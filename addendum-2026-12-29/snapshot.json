@@ -1,0 +1,1075 @@
+{
+  "scope": "Stellar Mainnet, 29 December 2026 UTC. Read-only venue check using loan sizes from 28 December. Selected public fields and calculations. No firm bids or execution.",
+  "baseline": "https://github.com/momimba/unborrow-rwa-exit-feasibility/blob/67c0bd64f164eaa9a8c5e728770394fb03698d6c/RESULTS.md",
+  "snapshot": {
+    "ledger": 66251485,
+    "closed_utc": "2026-12-29T12:55:23Z",
+    "hash": "27af6a7111057250a3e3e48f4d6f6c5dadf5dae65bab5a68eb6cc02918839e72",
+    "source": "https://horizon.stellar.org/ledgers/66251485"
+  },
+  "other_headers": [
+    {
+      "ledger": 66251486,
+      "closed_utc": "2026-12-29T12:55:28Z",
+      "hash": "8a4f77b154fe6c76c77fc056f3832ce0499d6a3851ca0bc893d2f84379b0733f",
+      "source": "https://horizon.stellar.org/ledgers/66251486"
+    },
+    {
+      "ledger": 66251509,
+      "closed_utc": "2026-12-29T12:57:23Z",
+      "hash": "72d12e8b62a3035112c01c53870f2a04b9c743344d6c6d4cacf82cb22e7a504d",
+      "source": "https://horizon.stellar.org/ledgers/66251509"
+    },
+    {
+      "ledger": 66251510,
+      "closed_utc": "2026-12-29T12:57:28Z",
+      "hash": "f9f11e82df3255ab19730bd72b1b8483c9009767532ae4092751fc5a415e1a73",
+      "source": "https://horizon.stellar.org/ledgers/66251510"
+    },
+    {
+      "ledger": 66251519,
+      "closed_utc": "2026-12-29T12:58:13Z",
+      "hash": "3a010ad4cb7f1602d5afe38827a4c5e5313389474500f10b0712206d538b96fb",
+      "source": "https://horizon.stellar.org/ledgers/66251519"
+    },
+    {
+      "ledger": 66155737,
+      "closed_utc": "2026-12-23T23:55:03Z",
+      "hash": "b2701eccce8b2da68c0802a69ef260500707a7981f25d7ad91b01d3efac31a5f",
+      "source": "https://horizon.stellar.org/ledgers/66155737"
+    }
+  ],
+  "identity": "assets.csv contains Mainnet IDs for every venue asset and comparison asset. The Testnet comparison and non-venue intermediates are identified separately. Issued SAC means a Stellar Asset Contract for a classic credit asset. Blank issuer flags do not describe custom token permissions.",
+  "methods": {
+    "rpc": "https://mainnet.sorobanrpc.com",
+    "read": "getLedgerEntries on contract instances, SAC Balance(pool) and AXIS Market(base,quote). Token IDs matched to contract metadata. Classic IDs rederived with the public network passphrase. Selected entries unchanged on second read at 66251486.",
+    "flags": "https://horizon.stellar.org/assets?asset_code={code}&asset_issuer={issuer}",
+    "units": "Token units unless raw is specified. All quotes are indicative. Live endpoints change and historical headers do not preserve full state."
+  },
+  "curve": {
+    "factory": "CC2DWZ5RDSC5BZKEDQ5BABNUATX5EFJ4GCOENDXULEDVBHH2OKXFKYS5",
+    "interface": "https://stellar.curve.finance/dex/stellar/pools/?active=no",
+    "registry": "https://api2.curve.finance/get_pools/1500",
+    "registry_generated_utc": "2026-12-29T12:37:35.625Z",
+    "event_index": "https://api.stellarindex.io/v1/contracts/CC2DWZ5RDSC5BZKEDQ5BABNUATX5EFJ4GCOENDXULEDVBHH2OKXFKYS5?limit=500",
+    "event_index_utc": "2026-12-29T12:50:22.853477173Z",
+    "pool_count": 4,
+    "two_token": 3,
+    "three_token": 1,
+    "ledger": 66251485,
+    "basis": "Coin order from Config.tokens. Reserves exclude admin balances. Raw SAC balances equal reserves plus admin balances. TVL and 24h volumes come from separate API samples, never from a valuation of RWA inventory.",
+    "pools": [
+      {
+        "index": 0,
+        "name": "USDC / USDT0 / PYUSD",
+        "pool": "CCCIPCJDDIGV7HAVUNAWHOLD3LGJ7N6OLS5RMGQXJFT2QBDNHMF2DKNI",
+        "metadata": "https://prices.curve.finance/v1/pools/stellar/CCCIPCJDDIGV7HAVUNAWHOLD3LGJ7N6OLS5RMGQXJFT2QBDNHMF2DKNI/metadata",
+        "deployed_ledger": 65080640,
+        "deployment_tx": "5961f48e5f08ba3703b8fab2c4f40b59177cf85b5b25cb05a4c280a050660525",
+        "last_modified": 66245882,
+        "registry_broken": false,
+        "registry_tvl_usd": "62.8968458",
+        "registry_usd_prices": [1.0, 1.0, 1.0],
+        "volume_source": "https://prices.curve.finance/v2/pools/1500/CCCIPCJDDIGV7HAVUNAWHOLD3LGJ7N6OLS5RMGQXJFT2QBDNHMF2DKNI",
+        "volume_read_utc": "2026-12-29T12:53:11.689Z",
+        "volume_24h_usd": "0.75495215",
+        "coins": [
+          {
+            "asset": "USDC",
+            "reserve": "16.2170426",
+            "reserve_raw": "162170426",
+            "admin_raw": "92314",
+            "sac_raw": "162262740",
+            "authorized": true,
+            "clawback": false
+          },
+          {
+            "asset": "USDT0",
+            "reserve": "29.1890701",
+            "reserve_raw": "291890701",
+            "admin_raw": "60217",
+            "sac_raw": "291950918",
+            "authorized": true,
+            "clawback": true
+          },
+          {
+            "asset": "PYUSD",
+            "reserve": "17.4907331",
+            "reserve_raw": "174907331",
+            "admin_raw": "114769",
+            "sac_raw": "175022100",
+            "authorized": true,
+            "clawback": true
+          }
+        ]
+      },
+      {
+        "index": 1,
+        "name": "USDT0 / USDC",
+        "pool": "CDBO7EYIJEORR5OFQ6S7CD53GLJXSQIKKABDIXDPGYRCINOXDHK35NJQ",
+        "metadata": "https://prices.curve.finance/v1/pools/stellar/CDBO7EYIJEORR5OFQ6S7CD53GLJXSQIKKABDIXDPGYRCINOXDHK35NJQ/metadata",
+        "deployed_ledger": 65444293,
+        "deployment_tx": "58c10a1a9e00f1f46eeee9c325f969e0c56d3b33c04a0218201ee2a1e8528af1",
+        "last_modified": 66245880,
+        "registry_broken": false,
+        "registry_tvl_usd": "1500100.0556323",
+        "registry_usd_prices": [1.0, 1.0],
+        "volume_source": "https://prices.curve.finance/v2/pools/1500/CDBO7EYIJEORR5OFQ6S7CD53GLJXSQIKKABDIXDPGYRCINOXDHK35NJQ",
+        "volume_read_utc": "2026-12-29T12:53:12.031Z",
+        "volume_24h_usd": "55595.6554696",
+        "coins": [
+          {
+            "asset": "USDT0",
+            "reserve": "987131.5167120",
+            "reserve_raw": "9871315167120",
+            "admin_raw": "21064343",
+            "sac_raw": "9871336231463",
+            "authorized": true,
+            "clawback": true
+          },
+          {
+            "asset": "USDC",
+            "reserve": "512968.5389203",
+            "reserve_raw": "5129685389203",
+            "admin_raw": "147967934",
+            "sac_raw": "5129833357137",
+            "authorized": true,
+            "clawback": false
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "name": "USDT0 / USDC #2",
+        "pool": "CD3P4C5ALF5PCM4H26KQNDOF6OMVV4K4YKIKCHUW6J24KVWSN7ERV3GK",
+        "metadata": "https://prices.curve.finance/v1/pools/stellar/CD3P4C5ALF5PCM4H26KQNDOF6OMVV4K4YKIKCHUW6J24KVWSN7ERV3GK/metadata",
+        "deployed_ledger": 65790404,
+        "deployment_tx": "a22dfafaa52e042b7be4bb7add2ee4420bd4325b5e7e39f160ab40c53a1a1812",
+        "last_modified": 66103244,
+        "registry_broken": false,
+        "registry_tvl_usd": "2.0001267",
+        "registry_usd_prices": [1.0, 1.0],
+        "volume_source": "https://prices.curve.finance/v2/pools/1500/CD3P4C5ALF5PCM4H26KQNDOF6OMVV4K4YKIKCHUW6J24KVWSN7ERV3GK",
+        "volume_read_utc": "2026-12-29T12:53:12.473Z",
+        "volume_24h_usd": "0.0",
+        "coins": [
+          {
+            "asset": "USDT0",
+            "reserve": "1.3148239",
+            "reserve_raw": "13148239",
+            "admin_raw": "0",
+            "sac_raw": "13148239",
+            "authorized": true,
+            "clawback": true
+          },
+          {
+            "asset": "USDC",
+            "reserve": "0.6853028",
+            "reserve_raw": "6853028",
+            "admin_raw": "158",
+            "sac_raw": "6853186",
+            "authorized": true,
+            "clawback": false
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "name": "EURC/EURQ",
+        "pool": "CDGKGEF2XOJ7X7K4NL7N3WIMN72NRCZIL2G3T65EILX6MX44CR6VUOLG",
+        "metadata": "https://prices.curve.finance/v1/pools/stellar/CDGKGEF2XOJ7X7K4NL7N3WIMN72NRCZIL2G3T65EILX6MX44CR6VUOLG/metadata",
+        "deployed_ledger": 65869072,
+        "deployment_tx": "774314c0da703fb72d6d945d1501121e03930fd5de3ddf26acf65b9cf91c5912",
+        "last_modified": 66010780,
+        "registry_broken": false,
+        "registry_tvl_usd": "0.0",
+        "registry_usd_prices": [null, null],
+        "volume_source": "https://prices.curve.finance/v2/pools/1500/CDGKGEF2XOJ7X7K4NL7N3WIMN72NRCZIL2G3T65EILX6MX44CR6VUOLG",
+        "volume_read_utc": "2026-12-29T12:53:12.454Z",
+        "volume_24h_usd": "0.0",
+        "coins": [
+          {
+            "asset": "EURC",
+            "reserve": "0.3139754",
+            "reserve_raw": "3139754",
+            "admin_raw": "258",
+            "sac_raw": "3140012",
+            "authorized": true,
+            "clawback": false
+          },
+          {
+            "asset": "EURQ",
+            "reserve": "0.9098962",
+            "reserve_raw": "9098962",
+            "admin_raw": "39",
+            "sac_raw": "9099001",
+            "authorized": true,
+            "clawback": true
+          }
+        ]
+      }
+    ],
+    "usdc_reserves_sum": "512985.4412657"
+  },
+  "axis": {
+    "contract": "CDEXKHTLZ24O7OIKNCUMA6I4KFINHOQQAHZ3RNYUH3THVKAFDLOGAXIS",
+    "ledger": 66251485,
+    "network": "mainnet",
+    "frozen": false,
+    "docs": "https://axis.markets/docs/developers/networks/",
+    "rest": "https://axis.markets/docs/developers/api/rest/",
+    "opened_source": "https://api.axis.markets/contract",
+    "orders_source": "https://api.axis.markets/markets?limit=1000",
+    "orders_next_page_results": 0,
+    "ticker_source": "https://api.axis.markets/ticker/24h",
+    "testnet_only_example": {
+      "symbol": "CETES",
+      "issuer": "GC3CW7EDYRTWQ635VDIGY6S4ZUF5L6TQ7AA4MWS7LEQDBLUSZXV7UPS4",
+      "contract": "CC72F57YTPX76HAA64JQOEGHQAPSADQWSY5DWVBR66JINPFDLNCQYHIC"
+    },
+    "contract_index_read_utc": "2026-12-29T12:55:27.431Z",
+    "orders_read_utc": "2026-12-29T12:55:27.529Z",
+    "observed_markets": 9,
+    "with_orders": 8,
+    "min_order_usd": "0.2000000",
+    "new_listing_xrf": "800.0000000",
+    "description": "AXIS events, persistent market records and 24h tickers reconciled. listed is the AXIS oracle flag. Depth query uses 100% band and 500 levels per side. [price in quote per base, quantity in base]. Per-book USDC out is sum(price times quantity) for USDC-quoted bids, sum(quantity) for USDC-base asks. Rounded levels, potential shared backing and eligibility constraints prevent adding these up as a fill.",
+    "markets": [
+      {
+        "pair": "XLM/USDC",
+        "documented_mainnet": true,
+        "created_utc": "2026-11-19T00:03:23Z",
+        "oracle_listed": [true, true],
+        "live_orders": true,
+        "trades_24h": 201,
+        "base_volume_24h": "510.6759107",
+        "quote_volume_24h": "56.4458349",
+        "depth_url": "https://api.axis.markets/depth?market=CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA%2FCCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75&depth=100&limit=500",
+        "best_bid": "0.10868709",
+        "best_ask": "0.10977942",
+        "bids": [["0.10868", "84.2627223"], ["0.10814", "84.6882916"], ["0.10759", "85.1181814"], ["0.10704", "85.5524579"], ["0.1065", "85.9911884"]],
+        "asks": [["0.10978", "84.7157989"], ["0.11033", "84.7157989"], ["0.11088", "84.7157989"], ["0.11142", "84.7157989"], ["0.11197", "84.7157989"]],
+        "bid_base": "425.6128416",
+        "ask_base": "423.5789945",
+        "displayed_usdc_out": "45.789326308230"
+      },
+      {
+        "pair": "USDT0/USDC",
+        "documented_mainnet": true,
+        "created_utc": "2026-11-19T00:08:38Z",
+        "oracle_listed": [true, true],
+        "live_orders": true,
+        "trades_24h": 207,
+        "base_volume_24h": "79.1046392",
+        "quote_volume_24h": "79.0294733",
+        "depth_url": "https://api.axis.markets/depth?market=CBSJZEIO5C7KC2SF3MKSNXXJSW5G3VTNBX4ATMKUI3B2MR4JKM4R26YF%2FCCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75&depth=100&limit=500",
+        "best_bid": "0.99815299",
+        "best_ask": "1.0001513",
+        "bids": [["0.99815", "9.1752166"], ["0.99715", "9.1844102"], ["0.99615", "9.1936222"], ["0.99515", "9.2028528"], ["0.99415", "9.2121019"]],
+        "asks": [["1.00016", "15.4844453"], ["1.00116", "15.4844453"], ["1.00215", "15.4844453"], ["1.00315", "15.4844453"], ["1.00415", "15.4844453"]],
+        "bid_base": "45.9682037",
+        "ask_base": "77.4222265",
+        "displayed_usdc_out": "45.791133902555"
+      },
+      {
+        "pair": "USDC/EURC",
+        "documented_mainnet": true,
+        "created_utc": "2026-11-19T00:09:33Z",
+        "oracle_listed": [true, true],
+        "live_orders": true,
+        "trades_24h": 192,
+        "base_volume_24h": "52.7152366",
+        "quote_volume_24h": "49.5398299",
+        "depth_url": "https://api.axis.markets/depth?market=CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75%2FCDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV&depth=100&limit=500",
+        "best_bid": "0.93978697",
+        "best_ask": "0.94355365",
+        "bids": [["0.93978", "8.503186"], ["0.9379", "8.5202607"], ["0.93602", "8.5374041"], ["0.93413", "8.5546166"], ["0.93225", "8.5718986"]],
+        "asks": [["0.94356", "9.1582699"], ["0.94544", "9.1582699"], ["0.94733", "9.1582699"], ["0.94921", "9.1582699"], ["0.95109", "9.1582699"]],
+        "bid_base": "42.6873660",
+        "ask_base": "45.7913495",
+        "displayed_usdc_out": "45.7913495"
+      },
+      {
+        "pair": "XLM/SolvBTC",
+        "documented_mainnet": true,
+        "created_utc": "2026-11-19T00:10:23Z",
+        "oracle_listed": [true, true],
+        "live_orders": true,
+        "trades_24h": 135,
+        "base_volume_24h": "430.1688445",
+        "quote_volume_24h": "0.0009986",
+        "depth_url": "https://api.axis.markets/depth?market=CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA%2FCBIJBDNZNF4X35BJ4FFZWCDBSCKOP5NB4PLG4SNENRMLAPYG4P5FM6VN&depth=100&limit=500",
+        "best_bid": "0.0000022906313",
+        "best_ask": "0.0000023369067",
+        "bids": [
+          ["0.0000022906", "128.6326599"],
+          ["0.0000022674", "129.945238"],
+          ["0.0000022443", "131.2848797"],
+          ["0.0000022212", "132.6524305"],
+          ["0.000002198", "134.0487719"]
+        ],
+        "asks": [
+          ["0.000002337", "84.714738"],
+          ["0.0000023601", "84.714738"],
+          ["0.0000023832", "84.714738"],
+          ["0.0000024064", "84.714738"],
+          ["0.0000024295", "84.714738"]
+        ],
+        "bid_base": "656.5639800",
+        "ask_base": "423.573690",
+        "displayed_usdc_out": null
+      },
+      {
+        "pair": "XLM/AQUA",
+        "documented_mainnet": true,
+        "created_utc": "2026-11-19T00:11:03Z",
+        "oracle_listed": [true, true],
+        "live_orders": true,
+        "trades_24h": 208,
+        "base_volume_24h": "678.4174372",
+        "quote_volume_24h": "415187.0405076",
+        "depth_url": "https://api.axis.markets/depth?market=CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA%2FCAUIKL3IYGMERDRUN6YSCLWVAKIFG5Q4YJHUKM4S4NJZQIA3BAS6OJPK&depth=100&limit=500",
+        "best_bid": "605.61763",
+        "best_ask": "615.38565",
+        "bids": [["605.61", "127.5199223"], ["600.73", "130.1227324"], ["595.84", "131.1893122"], ["590.96", "132.2735214"], ["586.08", "133.3758007"]],
+        "asks": [["615.39", "84.7152041"], ["620.27", "84.7190418"], ["625.16", "84.7190418"], ["630.04", "84.7190418"], ["634.93", "84.7190418"]],
+        "bid_base": "654.4812890",
+        "ask_base": "423.5913713",
+        "displayed_usdc_out": null
+      },
+      {
+        "pair": "PYUSD/USDC",
+        "documented_mainnet": true,
+        "created_utc": "2026-11-19T00:12:53Z",
+        "oracle_listed": [true, true],
+        "live_orders": true,
+        "trades_24h": 208,
+        "base_volume_24h": "69.6034669",
+        "quote_volume_24h": "69.5645956",
+        "depth_url": "https://api.axis.markets/depth?market=CCCRWH6Q3FNP3I2I57BDLM5AFAT7O6OF6GKQOC6SSJNDAVRZ57SPHGU2%2FCCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75&depth=100&limit=500",
+        "best_bid": "0.99786127",
+        "best_ask": "1.0018607",
+        "bids": [["0.99786", "9.177899"], ["0.99587", "9.1962181"], ["0.99389", "9.2145373"], ["0.99192", "9.2328564"], ["0.98995", "9.2511756"]],
+        "asks": [["1.00187", "13.4729338"], ["1.00388", "13.4729338"], ["1.0059", "13.4729338"], ["1.00793", "13.4729338"], ["1.00996", "13.4729338"]],
+        "bid_base": "46.0726864",
+        "ask_base": "67.3646690",
+        "displayed_usdc_out": "45.791188697992"
+      },
+      {
+        "pair": "XLM/XRF",
+        "documented_mainnet": true,
+        "created_utc": "2026-11-19T00:13:53Z",
+        "oracle_listed": [true, true],
+        "live_orders": true,
+        "trades_24h": 106,
+        "base_volume_24h": "497.2303081",
+        "quote_volume_24h": "760.4505421",
+        "depth_url": "https://api.axis.markets/depth?market=CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA%2FCBLLEW7HD2RWATVSMLAGWM4G3WCHSHDJ25ALP4DI6LULV5TU35N2CIZA&depth=100&limit=500",
+        "best_bid": "1.4805746",
+        "best_ask": "1.5104852",
+        "bids": [["1.4805", "165.0481334"], ["1.4656", "166.732298"], ["1.4506", "168.4511877"], ["1.4357", "170.2058875"], ["1.4207", "171.9975284"]],
+        "asks": [["1.5105", "84.7142959"], ["1.5255", "84.7190418"], ["1.5404", "84.7190418"], ["1.5554", "84.7190418"], ["1.5704", "84.7190418"]],
+        "bid_base": "842.4350350",
+        "ask_base": "423.5904631",
+        "displayed_usdc_out": null
+      },
+      {
+        "pair": "XRF/USDC",
+        "documented_mainnet": false,
+        "created_utc": "2026-11-25T19:35:11Z",
+        "oracle_listed": [true, true],
+        "live_orders": true,
+        "trades_24h": 104,
+        "base_volume_24h": "494.6659818",
+        "quote_volume_24h": "36.0696937",
+        "depth_url": "https://api.axis.markets/depth?market=CBLLEW7HD2RWATVSMLAGWM4G3WCHSHDJ25ALP4DI6LULV5TU35N2CIZA%2FCCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75&depth=100&limit=500",
+        "best_bid": "0.07253732",
+        "best_ask": "0.074002721",
+        "bids": [
+          ["0.072537", "126.2559721"],
+          ["0.071804", "127.5442983"],
+          ["0.071071", "128.859188"],
+          ["0.070339", "130.2014712"],
+          ["0.069606", "131.572013"]
+        ],
+        "asks": [
+          ["0.074003", "244.3660782"],
+          ["0.074736", "244.3660782"],
+          ["0.075469", "244.3660782"],
+          ["0.076201", "244.3660782"],
+          ["0.076934", "244.3660782"]
+        ],
+        "bid_base": "644.4329426",
+        "ask_base": "1221.8303910",
+        "displayed_usdc_out": "45.7910144133137"
+      },
+      {
+        "pair": "XLM/AFR",
+        "documented_mainnet": false,
+        "created_utc": "2026-11-25T19:35:41Z",
+        "oracle_listed": [true, false],
+        "live_orders": false,
+        "trades_24h": 0,
+        "base_volume_24h": "0",
+        "quote_volume_24h": "0",
+        "depth_url": "https://api.axis.markets/depth?market=CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA%2FCCG27OZ5AV4WUXS6XTECWAXEY5UOMEFI2CWFA3LHZGBTLYZWTJF3MJYQ&depth=100&limit=500",
+        "best_bid": null,
+        "best_ask": null,
+        "bids": [],
+        "asks": [],
+        "bid_base": "0",
+        "ask_base": "0",
+        "displayed_usdc_out": null
+      }
+    ],
+    "direct_records_absent": [
+      "CETES/USDC",
+      "USTRY/USDC",
+      "TESOURO/USDC",
+      "deJAAA/USDC",
+      "deJTRSY/USDC",
+      "CPCT/USDC",
+      "oUSD/USDC",
+      "EURQ/USDC",
+      "JAAA/USDC",
+      "CETES/oUSD"
+    ],
+    "quote_ledger": 66251485,
+    "example_requests": {
+      "repay-CETES": "https://api.axis.markets/quote?sellingAsset=CAL6ER2TI6CTRAY6BFXWNWA7WTYXUXTQCHUBCIBU5O6KM3HJFG6Z6VXV&buyingAsset=CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75&amount=5224419932&direction=strict_receive",
+      "lot-N5": "https://api.axis.markets/quote?sellingAsset=CC64WBDGS6QQP22QTTIACYIXT3WF7BBQEYOQPLTP7GTKYY7PZ74QYGSL&buyingAsset=CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75&amount=140613181001704593332701&direction=strict_send",
+      "one-XLM": "https://api.axis.markets/quote?sellingAsset=CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA&buyingAsset=CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75&amount=10000000&direction=strict_receive"
+    },
+    "quote_method": "GET https://api.axis.markets/quote with sellingAsset and buyingAsset from assets.csv, direction as shown and amount scaled to integer base units. strict_receive specifies buy amount, result is sale cost. strict_send specifies sell amount, result is proceeds. No direct-only flag. Best single route. Not firm.",
+    "cases": [
+      {
+        "case": "one-CETES",
+        "sell": "CETES",
+        "buy": "USDC",
+        "direction": "strict_receive",
+        "amount": "1.0000000",
+        "status": "unfeasible",
+        "path_count": 0,
+        "best_sold": null,
+        "best_result": null
+      },
+      {
+        "case": "one-USTRY",
+        "sell": "USTRY",
+        "buy": "USDC",
+        "direction": "strict_receive",
+        "amount": "1.0000000",
+        "status": "unfeasible",
+        "path_count": 0,
+        "best_sold": null,
+        "best_result": null
+      },
+      {
+        "case": "one-TESOURO",
+        "sell": "TESOURO",
+        "buy": "USDC",
+        "direction": "strict_receive",
+        "amount": "1.0000000",
+        "status": "unfeasible",
+        "path_count": 0,
+        "best_sold": null,
+        "best_result": null
+      },
+      {
+        "case": "one-deJAAA",
+        "sell": "deJAAA",
+        "buy": "USDC",
+        "direction": "strict_receive",
+        "amount": "1.0000000",
+        "status": "unfeasible",
+        "path_count": 0,
+        "best_sold": null,
+        "best_result": null
+      },
+      {
+        "case": "one-deJTRSY",
+        "sell": "deJTRSY",
+        "buy": "USDC",
+        "direction": "strict_receive",
+        "amount": "1.0000000",
+        "status": "unfeasible",
+        "path_count": 0,
+        "best_sold": null,
+        "best_result": null
+      },
+      {
+        "case": "one-oUSD",
+        "sell": "oUSD",
+        "buy": "USDC",
+        "direction": "strict_receive",
+        "amount": "1.0000000",
+        "status": "unfeasible",
+        "path_count": 0,
+        "best_sold": null,
+        "best_result": null
+      },
+      {
+        "case": "one-CPCT",
+        "sell": "CPCT",
+        "buy": "USDC",
+        "direction": "strict_receive",
+        "amount": "1.0000000",
+        "status": "unfeasible",
+        "path_count": 0,
+        "best_sold": null,
+        "best_result": null
+      },
+      {
+        "case": "one-XLM",
+        "sell": "XLM",
+        "buy": "USDC",
+        "direction": "strict_receive",
+        "amount": "1.0000000",
+        "status": "success",
+        "path_count": 2,
+        "best_sold": "9.2007250",
+        "best_result": "9.2007250"
+      },
+      {
+        "case": "one-USDT0",
+        "sell": "USDT0",
+        "buy": "USDC",
+        "direction": "strict_receive",
+        "amount": "1.0000000",
+        "status": "success",
+        "path_count": 1,
+        "best_sold": "1.0018505",
+        "best_result": "1.0018505"
+      },
+      {
+        "case": "one-PYUSD",
+        "sell": "PYUSD",
+        "buy": "USDC",
+        "direction": "strict_receive",
+        "amount": "1.0000000",
+        "status": "success",
+        "path_count": 1,
+        "best_sold": "1.0021434",
+        "best_result": "1.0021434"
+      },
+      {
+        "case": "repay-CETES",
+        "sell": "CETES",
+        "buy": "USDC",
+        "direction": "strict_receive",
+        "amount": "522.4419932",
+        "status": "unfeasible",
+        "path_count": 0,
+        "best_sold": null,
+        "best_result": null
+      },
+      {
+        "case": "repay-USTRY",
+        "sell": "USTRY",
+        "buy": "USDC",
+        "direction": "strict_receive",
+        "amount": "522.4419932",
+        "status": "unfeasible",
+        "path_count": 0,
+        "best_sold": null,
+        "best_result": null
+      },
+      {
+        "case": "repay-TESOURO",
+        "sell": "TESOURO",
+        "buy": "USDC",
+        "direction": "strict_receive",
+        "amount": "522.4419932",
+        "status": "unfeasible",
+        "path_count": 0,
+        "best_sold": null,
+        "best_result": null
+      },
+      {
+        "case": "repay-XLM",
+        "sell": "XLM",
+        "buy": "USDC",
+        "direction": "strict_receive",
+        "amount": "522.4419932",
+        "status": "unfeasible",
+        "path_count": 0,
+        "best_sold": null,
+        "best_result": null
+      },
+      {
+        "case": "repay-USDT0",
+        "sell": "USDT0",
+        "buy": "USDC",
+        "direction": "strict_receive",
+        "amount": "522.4419932",
+        "status": "unfeasible",
+        "path_count": 0,
+        "best_sold": null,
+        "best_result": null
+      },
+      {
+        "case": "repay-PYUSD",
+        "sell": "PYUSD",
+        "buy": "USDC",
+        "direction": "strict_receive",
+        "amount": "522.4419932",
+        "status": "unfeasible",
+        "path_count": 0,
+        "best_sold": null,
+        "best_result": null
+      },
+      {
+        "case": "repay-EURC",
+        "sell": "EURC",
+        "buy": "USDC",
+        "direction": "strict_receive",
+        "amount": "522.4419932",
+        "status": "unfeasible",
+        "path_count": 0,
+        "best_sold": null,
+        "best_result": null
+      },
+      {
+        "case": "repay-XRF",
+        "sell": "XRF",
+        "buy": "USDC",
+        "direction": "strict_receive",
+        "amount": "522.4419932",
+        "status": "unfeasible",
+        "path_count": 0,
+        "best_sold": null,
+        "best_result": null
+      },
+      {
+        "case": "orbit",
+        "sell": "CETES",
+        "buy": "oUSD",
+        "direction": "strict_receive",
+        "amount": "7.0566342",
+        "status": "unfeasible",
+        "path_count": 0,
+        "best_sold": null,
+        "best_result": null
+      },
+      {
+        "case": "payoff-N6",
+        "sell": "deJAAA",
+        "buy": "USDC",
+        "direction": "strict_receive",
+        "amount": "3087479.4562845",
+        "status": "unfeasible",
+        "path_count": 0,
+        "best_sold": null,
+        "best_result": null
+      },
+      {
+        "case": "lot-N6",
+        "sell": "deJAAA",
+        "buy": "USDC",
+        "direction": "strict_send",
+        "amount": "2969877.075053595181663963",
+        "status": "unfeasible",
+        "path_count": 0,
+        "best_sold": null,
+        "best_result": null
+      },
+      {
+        "case": "payoff-N9",
+        "sell": "deJAAA",
+        "buy": "USDC",
+        "direction": "strict_receive",
+        "amount": "360222.8749841",
+        "status": "unfeasible",
+        "path_count": 0,
+        "best_sold": null,
+        "best_result": null
+      },
+      {
+        "case": "lot-N9",
+        "sell": "deJAAA",
+        "buy": "USDC",
+        "direction": "strict_send",
+        "amount": "346501.951987918258909777",
+        "status": "unfeasible",
+        "path_count": 0,
+        "best_sold": null,
+        "best_result": null
+      },
+      {
+        "case": "payoff-N5",
+        "sell": "deJAAA",
+        "buy": "USDC",
+        "direction": "strict_receive",
+        "amount": "146181.2380291",
+        "status": "unfeasible",
+        "path_count": 0,
+        "best_sold": null,
+        "best_result": null
+      },
+      {
+        "case": "lot-N5",
+        "sell": "deJAAA",
+        "buy": "USDC",
+        "direction": "strict_send",
+        "amount": "140613.181001704593332701",
+        "status": "unfeasible",
+        "path_count": 0,
+        "best_sold": null,
+        "best_result": null
+      }
+    ],
+    "case_sources": {
+      "payoff": "https://github.com/momimba/unborrow-rwa-exit-feasibility/blob/67c0bd64f164eaa9a8c5e728770394fb03698d6c/tables/loans.csv",
+      "lot": "https://github.com/momimba/unborrow-rwa-exit-feasibility/blob/67c0bd64f164eaa9a8c5e728770394fb03698d6c/tables/dealer.csv",
+      "lot_basis": "Modeled delivered deJAAA at 200 bp discount. Quote input only, no assumption or observation of delivery.",
+      "repay_and_orbit": "https://github.com/momimba/unborrow-rwa-exit-feasibility/blob/67c0bd64f164eaa9a8c5e728770394fb03698d6c/tables/summary.json"
+    }
+  },
+  "horizon": {
+    "ledger": 66251485,
+    "examples": {
+      "rcv-USDC": "https://horizon.stellar.org/paths/strict-receive?source_assets=CETES%3AGCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC%2CUSTRY%3AGCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC%2CTESOURO%3AGCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC&destination_amount=522.4419932&destination_asset_type=credit_alphanum4&destination_asset_code=USDC&destination_asset_issuer=GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+      "rcv-oUSD": "https://horizon.stellar.org/paths/strict-receive?source_assets=CETES%3AGCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC&destination_amount=7.0566342&destination_asset_type=credit_alphanum4&destination_asset_code=oUSD&destination_asset_issuer=GBIWJGAOSFC4KUPHXM573TKTWHMI7VW7D4GCHYZYH243Q6HVBV7ORBIT",
+      "snd-CETES": "https://horizon.stellar.org/paths/strict-send?destination_assets=USDC%3AGA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN%2CUSDT0%3AGATISXX6BZ6NC7IKQBY37CJD4SOZL3CYZJWXEDG6JVIY4WBS6KXJHN6Q%2CPYUSD%3AGDQE7IXJ4HUHV6RQHIUPRJSEZE4DRS5WY577O2FY6YQ5LVWZ7JZTU2V5%2CEURC%3AGDHU6WRG4IEQXM5NZ4BMPKOXHW76MZM4Y2IEMFDVXBSDP6SJY4ITNPP2%2CEURQ%3AGCA6KZBWPBOEF6M2MZBTXRMKLMWRZOUCL2JFSIDT3WTDBOFIVDC4C4CE%2Cnative%2CXRF%3AGCHI6I3X62ND5XUMWINNNKXS2HPYZWKFQBZZYBSMHJ4MIP2XJXSZTXRF%2CAQUA%3AGBNZILSTVQZ4R7IKQDGHYGY2QXL5QOFJYQMXPKWRRM5PAV7Y4M67AQUA%2CAFR%3AGBX6YI45VU7WNAAKA3RBFDR3I3UKNFHTJPQ5F6KOOKSGYIAM4TRQN54W%2CoUSD%3AGBIWJGAOSFC4KUPHXM573TKTWHMI7VW7D4GCHYZYH243Q6HVBV7ORBIT&source_amount=14478.6235747&source_asset_type=credit_alphanum12&source_asset_code=CETES&source_asset_issuer=GCRYUGD5NVARGXT56XEZI5CIFCQETYHAPQQTHO2O3IQZTHDH4LATMYWC"
+    },
+    "method": "Horizon Latest-Ledger response header. strict-receive uses CETES, USTRY and TESOURO sources for each 522.4419932-unit target. Orbit uses CETES alone and 7.0566342 oUSD. strict-send uses listed lot sizes. Exact code and issuer from assets.csv. Empty via means no intermediate token. No path reservation.",
+    "strict_receive": {
+      "USDC": [
+        {"sell": "CETES", "input": "8662.8892039", "via": [], "buy": "USDC", "output": "522.4419932"},
+        {"sell": "TESOURO", "input": "2287.6997099", "via": [], "buy": "USDC", "output": "522.4419932"},
+        {"sell": "USTRY", "input": "481.5609773", "via": [], "buy": "USDC", "output": "522.4419932"}
+      ],
+      "USDT0": [
+        {"sell": "CETES", "input": "8663.7980095", "via": ["USDC"], "buy": "USDT0", "output": "522.4419932"},
+        {"sell": "TESOURO", "input": "2287.9397077", "via": ["USDC"], "buy": "USDT0", "output": "522.4419932"},
+        {"sell": "USTRY", "input": "481.6114969", "via": ["USDC"], "buy": "USDT0", "output": "522.4419932"}
+      ],
+      "PYUSD": [
+        {"sell": "CETES", "input": "8662.3418972", "via": ["USDC"], "buy": "PYUSD", "output": "522.4419932"},
+        {"sell": "TESOURO", "input": "2287.5551769", "via": ["USDC"], "buy": "PYUSD", "output": "522.4419932"},
+        {"sell": "USTRY", "input": "481.5305531", "via": ["USDC"], "buy": "PYUSD", "output": "522.4419932"}
+      ],
+      "oUSD": []
+    },
+    "strict_send": [
+      {
+        "sell": "CETES",
+        "input": "14478.6235747",
+        "direct_usdc": "873.1776179",
+        "sample": "Full Etherfuse holding",
+        "alternatives": [
+          {
+            "via": [],
+            "received": "XLM",
+            "quantity": "362.0412786",
+            "axis_ledger": 66251509,
+            "axis_status": "success",
+            "axis_sold": "362.0412778",
+            "axis_best_usdc": "39.0208239"
+          },
+          {
+            "via": ["XLM"],
+            "received": "PYUSD",
+            "quantity": "39.5197907",
+            "axis_ledger": 66251509,
+            "axis_status": "success",
+            "axis_sold": "39.5197907",
+            "axis_best_usdc": "39.3042616"
+          },
+          {
+            "via": ["XLM"],
+            "received": "USDT0",
+            "quantity": "36.2042826",
+            "axis_ledger": 66251509,
+            "axis_status": "success",
+            "axis_sold": "36.2042826",
+            "axis_best_usdc": "36.0839334"
+          }
+        ]
+      },
+      {
+        "sell": "USTRY",
+        "input": "465.3921848",
+        "direct_usdc": "504.9005881",
+        "sample": "Full Etherfuse holding",
+        "alternatives": [
+          {
+            "via": [],
+            "received": "XLM",
+            "quantity": "1096.6254081",
+            "axis_ledger": 66251509,
+            "axis_status": "unfeasible",
+            "axis_sold": null,
+            "axis_best_usdc": null
+          },
+          {
+            "via": ["XLM"],
+            "received": "PYUSD",
+            "quantity": "119.4712368",
+            "axis_ledger": 66251509,
+            "axis_status": "unfeasible",
+            "axis_sold": null,
+            "axis_best_usdc": null
+          },
+          {
+            "via": ["XLM"],
+            "received": "USDT0",
+            "quantity": "102.2690650",
+            "axis_ledger": 66251509,
+            "axis_status": "unfeasible",
+            "axis_sold": null,
+            "axis_best_usdc": null
+          }
+        ]
+      },
+      {
+        "sell": "TESOURO",
+        "input": "2049.6517005",
+        "direct_usdc": "468.0789682",
+        "sample": "Full Etherfuse holding",
+        "alternatives": [
+          {
+            "via": [],
+            "received": "XLM",
+            "quantity": "410.3956963",
+            "axis_ledger": 66251509,
+            "axis_status": "success",
+            "axis_sold": "410.3956961",
+            "axis_best_usdc": "44.1706866"
+          },
+          {
+            "via": ["XLM"],
+            "received": "PYUSD",
+            "quantity": "44.7948180",
+            "axis_ledger": 66251509,
+            "axis_status": "success",
+            "axis_sold": "44.7948180",
+            "axis_best_usdc": "44.5263140"
+          },
+          {
+            "via": ["XLM"],
+            "received": "USDT0",
+            "quantity": "41.0397437",
+            "axis_ledger": 66251509,
+            "axis_status": "success",
+            "axis_sold": "41.0397437",
+            "axis_best_usdc": "40.8916893"
+          }
+        ]
+      },
+      {
+        "sell": "CETES",
+        "input": "239.8423577",
+        "direct_usdc": "14.4644259",
+        "sample": "Orbit posted CETES",
+        "best_ousd": {
+          "sell": "CETES",
+          "input": "239.8423577",
+          "via": ["USDC", "yXLM:GARDNV3Q7YGT4AKSDF25LT32YSCCW4EV22Y2TV3I2PU2MMXJTEDL5T55"],
+          "buy": "oUSD",
+          "output": "1.1234966"
+        }
+      },
+      {
+        "sell": "CETES",
+        "input": "8693.5753942",
+        "direct_usdc": "524.2926176",
+        "sample": "28 Dec indicative payoff lot",
+        "alternatives": [
+          {
+            "via": [],
+            "received": "XLM",
+            "quantity": "351.4215855",
+            "axis_ledger": 66251509,
+            "axis_status": "success",
+            "axis_sold": "351.4215851",
+            "axis_best_usdc": "37.8898009"
+          },
+          {
+            "via": ["XLM"],
+            "received": "PYUSD",
+            "quantity": "38.3612787",
+            "axis_ledger": 66251509,
+            "axis_status": "success",
+            "axis_sold": "38.3612787",
+            "axis_best_usdc": "38.1573840"
+          },
+          {
+            "via": ["XLM"],
+            "received": "USDT0",
+            "quantity": "35.1423091",
+            "axis_ledger": 66251509,
+            "axis_status": "success",
+            "axis_sold": "35.1423091",
+            "axis_best_usdc": "35.0271046"
+          }
+        ]
+      },
+      {
+        "sell": "CETES",
+        "input": "660.0000000",
+        "direct_usdc": "39.8033158",
+        "sample": "Illustrative slice",
+        "alternatives": [
+          {
+            "via": [],
+            "received": "XLM",
+            "quantity": "185.5846701",
+            "axis_ledger": 66251509,
+            "axis_status": "success",
+            "axis_sold": "185.5846697",
+            "axis_best_usdc": "20.1062339"
+          },
+          {
+            "via": ["XLM"],
+            "received": "PYUSD",
+            "quantity": "20.2645369",
+            "axis_ledger": 66251509,
+            "axis_status": "success",
+            "axis_sold": "20.2645369",
+            "axis_best_usdc": "20.1954158"
+          },
+          {
+            "via": ["XLM"],
+            "received": "USDT0",
+            "quantity": "18.5585512",
+            "axis_ledger": 66251510,
+            "axis_status": "success",
+            "axis_sold": "18.5585512",
+            "axis_best_usdc": "18.5146991"
+          }
+        ]
+      },
+      {
+        "sell": "CETES",
+        "input": "17.0000000",
+        "direct_usdc": "1.0252369",
+        "sample": "Illustrative slice",
+        "alternatives": [
+          {
+            "via": [],
+            "received": "XLM",
+            "quantity": "9.1351583",
+            "axis_ledger": 66251510,
+            "axis_status": "success",
+            "axis_sold": "9.1351579",
+            "axis_best_usdc": "0.9928737"
+          },
+          {
+            "via": ["XLM"],
+            "received": "PYUSD",
+            "quantity": "0.9974948",
+            "axis_ledger": 66251510,
+            "axis_status": "success",
+            "axis_sold": "0.9974948",
+            "axis_best_usdc": "0.9953614"
+          },
+          {
+            "via": ["XLM"],
+            "received": "USDT0",
+            "quantity": "0.9876064",
+            "axis_ledger": 66251510,
+            "axis_status": "success",
+            "axis_sold": "0.9876064",
+            "axis_best_usdc": "0.9857822"
+          }
+        ]
+      }
+    ],
+    "other_classic_intermediates": {
+      "yXLM": {
+        "issuer": "GARDNV3Q7YGT4AKSDF25LT32YSCCW4EV22Y2TV3I2PU2MMXJTEDL5T55",
+        "contract": "CBZVSNVB55ANF24QVJL2K5QCLOAB6XITGTGXYEAF6NPTXYKEJUYQOHFC"
+      }
+    },
+    "strict_send_selection": "Best direct-to-USDC result and best USDC-bypassing XLM, USDT0 and PYUSD results returned. The latter are inputs to separate AXIS strict_send estimates at the listed later ledger. Some XLM quotes leave less than 0.000001 XLM unsold. These are sample conversions, never combined cash. Orbit also records its highest oUSD output."
+  },
+  "aquarius": {
+    "source": "https://amm-api.aqua.network/api/external/v2/find-path-strict-receive/",
+    "docs": "https://docs.aqua.network/developers/reference/backend-api",
+    "method": "External read-only route estimate. Amount 5224419932 raw target units, max_depth 3. No ledger returned. Checking equal token quantities does not assume equality in price.",
+    "estimates": [
+      {"source": "CETES", "target": "USDC", "utc": "2026-12-29T12:58:17.402Z", "http": "200", "via": [], "amount_in": "8664.5329337"},
+      {"source": "CETES", "target": "USDT0", "utc": "2026-12-29T12:58:17.324Z", "http": "200", "via": ["USDC"], "amount_in": "8658.0552808"},
+      {"source": "CETES", "target": "PYUSD", "utc": "2026-12-29T12:58:17.376Z", "http": "200", "via": ["USDC"], "amount_in": "8671.9700871"},
+      {"source": "USTRY", "target": "USDC", "utc": "2026-12-29T12:58:17.762Z", "http": "200", "via": ["sUSD"], "amount_in": "482.7549940"},
+      {
+        "source": "USTRY",
+        "target": "USDT0",
+        "utc": "2026-12-29T12:58:17.895Z",
+        "http": "200",
+        "via": ["sUSD", "USDC"],
+        "amount_in": "482.3939720"
+      },
+      {
+        "source": "USTRY",
+        "target": "PYUSD",
+        "utc": "2026-12-29T12:58:18.043Z",
+        "http": "200",
+        "via": ["sUSD", "USDC"],
+        "amount_in": "483.1694925"
+      },
+      {"source": "TESOURO", "target": "USDC", "utc": "2026-12-29T12:58:17.575Z", "http": "200", "via": ["sUSD"], "amount_in": "2302.0229332"},
+      {
+        "source": "TESOURO",
+        "target": "USDT0",
+        "utc": "2026-12-29T12:58:17.741Z",
+        "http": "200",
+        "via": ["sUSD", "USDC"],
+        "amount_in": "2300.2965489"
+      },
+      {
+        "source": "TESOURO",
+        "target": "PYUSD",
+        "utc": "2026-12-29T12:58:17.717Z",
+        "http": "200",
+        "via": ["sUSD", "USDC"],
+        "amount_in": "2304.0050479"
+      },
+      {"source": "deJAAA", "target": "USDC", "utc": "2026-12-29T12:58:18.064Z", "http": "400", "error": "input asset missing from this API"},
+      {"source": "deJAAA", "target": "USDT0", "utc": "2026-12-29T12:58:18.056Z", "http": "400", "error": "input asset missing from this API"},
+      {"source": "deJAAA", "target": "PYUSD", "utc": "2026-12-29T12:58:18.635Z", "http": "400", "error": "input asset missing from this API"}
+    ],
+    "additional_intermediate": {
+      "sUSD": {
+        "issuer": "GCHW7CWI7GMIYQYFXMFJNJX5645XGWIINIAEQK3SABQO6CAYL5T7JYIH",
+        "contract": "CDFZUVS5YNLXU7VENKOUDEOHCJGKQNVUBWD7KMN6E7ZROKPYPFLRUJFG"
+      }
+    }
+  },
+  "deJAAA": {
+    "events_reference": "https://developers.stellar.org/docs/data/apis/rpc/api-reference/methods/getEvents",
+    "issuer_metadata": "https://ipfs.centrifuge.io/ipfs/bafkreibaigdkggcqvg67kcgjfmnjnvsaczi5a2csmar356anotdi46leyi",
+    "investor_type": "Non-US Persons and Entities",
+    "token_and_vaults": "https://docs.centrifuge.io/developer/protocol/deployments/",
+    "soroswap_index": {
+      "source": "https://api.stellarindex.io/v1/pools/reserves?asset=CC64WBDGS6QQP22QTTIACYIXT3WF7BBQEYOQPLTP7GTKYY7PZ74QYGSL",
+      "as_of": "2026-12-29T12:57:29.34872328Z",
+      "sources": ["soroswap"],
+      "matches": 0
+    },
+    "sushi": {
+      "pool": "CD7ZJUQEJODTJXWJMDJRV7UHCANOBX3FC6KXJV3DMIFX3JXUWMF3U3T5",
+      "ledger": 66251509,
+      "token0": "USDC",
+      "token1": "deJAAA",
+      "usdc_balance_raw": "21661665317293",
+      "usdc": "2166166.5317293",
+      "last_modified": 66155737,
+      "n6_liability_28_dec": "3087479.4562845",
+      "n6_gap_before_costs": "921312.9245552",
+      "limitation": "Observed token inventory, not executable output. No revaluation of the loans."
+    },
+    "events_method": "getEvents, type contract, exact deJAAA ID. Ranges exclude endLedger. Control contains the previous study's 23 December swap. An empty interval does not rule out unfilled orders or private RFQs.",
+    "events": [
+      {
+        "startLedger": 66155737,
+        "endLedger": 66155738,
+        "count": 4,
+        "prior_swap": "https://horizon.stellar.org/transactions/d84960a373771f9b54e130fc3a0050f538ef8d40aad2316019ef84835191776e/operations"
+      },
+      {"startLedger": 66235913, "endLedger": 66243913, "count": 0},
+      {"startLedger": 66243913, "endLedger": 66251520, "count": 0}
+    ]
+  }
+}

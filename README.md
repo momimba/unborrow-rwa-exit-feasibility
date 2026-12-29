@@ -14,6 +14,7 @@ Templar held **3,557,679.41 USDC** of principal across 12 positions in the seven
 
 Even assuming delivery, [selling the two smaller lots in sequence](tables/sequential.csv) at a modeled 3% discount loses **2,376.43 USDC** without pool replenishment. No firm bid, Stellar deJAAA redemption route or borrower mandate was verified. [Reconsideration criteria](RESULTS.md#when-to-reconsider) cover demand, control of collateral and executable prices.
 
+[Curve and AXIS addendum](addendum-2026-12-29/ADDENDUM.md) &emsp; 29 December 2026, 12:55–12:58 UTC
 ## Reproduce offline
 
 Use Python 3.9 or later from this directory. No dependencies, network access or wallet are required.
