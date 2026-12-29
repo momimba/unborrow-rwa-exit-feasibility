@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="568" viewBox="0 0 920 568" role="img" aria-labelledby="name detail" lang="en">
+ <title id="name">The largest Templar loan exceeds the Sushi pool’s USDC balance</title>
+ <desc id="detail">Three deJAAA positions account for 99.9968% of selected USDC principal. N6 accounts for 85.87%, N9 for 10.06% and N5 for 4.06%. N6 owes 3,087,479.46 USDC including interest and fees. The pool holds 2,166,166.53 USDC. The difference is 921,312.92 before costs, using unrounded inputs.</desc>
+ <style>
+  svg {max-width:100%;height:auto}
+  text {font-family:"Overused Grotesk",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+  .bold {font-weight:650;letter-spacing:-.02em}
+  .mono {font-family:"LT Superior Mono",ui-monospace,Menlo,Consolas,monospace;font-weight:600;letter-spacing:.025em}
+  path {stroke-linejoin:round;stroke-linecap:round}
+  .narrow {display:none}
+  @media (max-width:620px) {.wide {display:none} .narrow {display:inline}}
+ </style>
+ <rect width="920" height="568" rx="16" fill="#111b2b"/>
+  <g class="wide">
+  <path transform="translate(36 26)" d="M0 0H7.5V20H18.7L12.8 27.5H3L1 26.6L0 24.7ZM21.5 0H29V24.7L27.8 26.8L26 27.5H17.3L21.5 22.2Z" fill="#91bcff"/>
+  <text x="78" y="51" text-anchor="start" font-size="28" fill="#eef5ff" class="bold">Unborrow</text>
+  <text x="884" y="49" text-anchor="end" font-size="17" fill="#91bcff" class="mono">TEMPLAR  /  NEAR MAINNET  /  28 DEC 2026</text>
+  <path d="M36 75 L884 75" stroke="#465d7a" stroke-width="1.7" stroke-dasharray=".2 6.5"/>
+  <text x="35" y="133" text-anchor="start" font-size="40" fill="#eef5ff" class="bold">Three loans hold 99.9968% of principal</text>
+  <text x="36" y="176" text-anchor="start" font-size="23" fill="#b3c5dc" class="">12 positions   /   10 accounts   /   3,557,679.41 USDC</text>
+  <rect x="36.000" y="202" width="728.216" height="33" fill="#91bcff"/>
+  <rect x="764.216" y="202" width="85.332" height="33" fill="#63deb2"/>
+  <rect x="849.548" y="202" width="34.425" height="33" fill="#b3c5dc"/>
+  <circle cx="43" cy="271" r="7" fill="#91bcff"/>
+  <text x="61" y="281" text-anchor="start" font-size="22" fill="#91bcff" class="bold">N6   85.87%</text>
+  <circle cx="284" cy="271" r="7" fill="#63deb2"/>
+  <text x="302" y="281" text-anchor="start" font-size="22" fill="#63deb2" class="bold">N9   10.06%</text>
+  <circle cx="525" cy="271" r="7" fill="#b3c5dc"/>
+  <text x="543" y="281" text-anchor="start" font-size="22" fill="#b3c5dc" class="bold">N5   4.06%</text>
+  <text x="36" y="322" text-anchor="start" font-size="20" fill="#b3c5dc" class="">Other nine combined    115.25 USDC   /   0.0032%</text>
+  <path d="M36 350 L884 350" stroke="#465d7a" stroke-width="1.7" stroke-dasharray=".2 6.5"/>
+  <text x="36" y="391" text-anchor="start" font-size="17" fill="#91bcff" class="mono">N6 LIABILITY</text>
+  <text x="884" y="391" text-anchor="end" font-size="17" fill="#91bcff" class="mono">SUSHI CASH  /  STELLAR</text>
+  <text x="35" y="447" text-anchor="start" font-size="42" fill="#eef5ff" class="bold">3,087,479.4563</text>
+  <text x="884" y="447" text-anchor="end" font-size="42" fill="#eef5ff" class="bold">2,166,166.5317</text>
+  <path d="M443 432 L477 432" stroke="#b3c5dc" stroke-width="4"/>
+  <rect x="36" y="474" width="848" height="69" rx="14" fill="#19263a" stroke="#465d7a" stroke-width="1.5"/>
+  <text x="58" y="519" text-anchor="start" font-size="23" fill="#eef5ff" class="bold">Cash shortfall before costs</text>
+  <text x="863" y="519" text-anchor="end" font-size="27" fill="#91bcff" class="bold">921,312.9246 USDC</text>
+  </g>
+  <g class="narrow">
+  <path transform="translate(36 26)" d="M0 0H7.5V20H18.7L12.8 27.5H3L1 26.6L0 24.7ZM21.5 0H29V24.7L27.8 26.8L26 27.5H17.3L21.5 22.2Z" fill="#91bcff"/>
+  <text x="78" y="51" text-anchor="start" font-size="31" fill="#eef5ff" class="bold">Unborrow</text>
+  <text x="884" y="49" text-anchor="end" font-size="24" fill="#91bcff" class="mono">TEMPLAR  /  28 DEC 2026</text>
+  <path d="M36 75 L884 75" stroke="#465d7a" stroke-width="1.7" stroke-dasharray=".2 6.5"/>
+  <text x="35" y="133" text-anchor="start" font-size="41" fill="#eef5ff" class="bold">Three loans hold 99.9968% of principal</text>
+  <text x="36" y="176" text-anchor="start" font-size="29" fill="#b3c5dc" class="">12 positions   /   10 accounts   /   3,557,679.41 USDC</text>
+  <rect x="36.000" y="202" width="728.216" height="33" fill="#91bcff"/>
+  <rect x="764.216" y="202" width="85.332" height="33" fill="#63deb2"/>
+  <rect x="849.548" y="202" width="34.425" height="33" fill="#b3c5dc"/>
+  <circle cx="43" cy="271" r="7" fill="#91bcff"/>
+  <text x="61" y="281" text-anchor="start" font-size="28" fill="#91bcff" class="bold">N6   85.87%</text>
+  <circle cx="284" cy="271" r="7" fill="#63deb2"/>
+  <text x="302" y="281" text-anchor="start" font-size="28" fill="#63deb2" class="bold">N9   10.06%</text>
+  <circle cx="525" cy="271" r="7" fill="#b3c5dc"/>
+  <text x="543" y="281" text-anchor="start" font-size="28" fill="#b3c5dc" class="bold">N5   4.06%</text>
+  <text x="36" y="322" text-anchor="start" font-size="26" fill="#b3c5dc" class="">Other nine combined    115.25 USDC   /   0.0032%</text>
+  <path d="M36 350 L884 350" stroke="#465d7a" stroke-width="1.7" stroke-dasharray=".2 6.5"/>
+  <text x="36" y="391" text-anchor="start" font-size="24" fill="#91bcff" class="mono">N6 LIABILITY</text>
+  <text x="884" y="391" text-anchor="end" font-size="24" fill="#91bcff" class="mono">SUSHI CASH  /  STELLAR</text>
+  <text x="35" y="447" text-anchor="start" font-size="43" fill="#eef5ff" class="bold">3,087,479.4563</text>
+  <text x="884" y="447" text-anchor="end" font-size="43" fill="#eef5ff" class="bold">2,166,166.5317</text>
+  <path d="M443 432 L477 432" stroke="#b3c5dc" stroke-width="4"/>
+  <rect x="36" y="474" width="848" height="69" rx="14" fill="#19263a" stroke="#465d7a" stroke-width="1.5"/>
+  <text x="58" y="519" text-anchor="start" font-size="27" fill="#eef5ff" class="bold">Cash shortfall before costs</text>
+  <text x="863" y="519" text-anchor="end" font-size="32" fill="#91bcff" class="bold">921,312.9246 USDC</text>
+  </g>
+</svg>

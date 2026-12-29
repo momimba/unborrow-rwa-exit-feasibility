@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="586" viewBox="0 0 920 586" role="img" aria-labelledby="name detail" lang="en">
+ <title id="name">Who controls the collateral after repayment?</title>
+ <desc id="detail">An observed Unborrow close on Stellar Testnet repaid USDC and delivered XLM atomically. In a hypothetical Templar exit the dealer pays first, the owner separately withdraws and delivers deJAAA, and HOT payout and sale follow. A failure later would not unwind the repayment.</desc>
+ <style>
+  svg {max-width:100%;height:auto}
+  text {font-family:"Overused Grotesk",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+  .bold {font-weight:650;letter-spacing:-.02em}
+  .mono {font-family:"LT Superior Mono",ui-monospace,Menlo,Consolas,monospace;font-weight:600;letter-spacing:.025em}
+  path {stroke-linejoin:round;stroke-linecap:round}
+  .narrow {display:none}
+  @media (max-width:620px) {.wide {display:none} .narrow {display:inline}}
+ </style>
+ <rect width="920" height="586" rx="16" fill="#111b2b"/>
+  <g class="wide">
+  <path transform="translate(36 26)" d="M0 0H7.5V20H18.7L12.8 27.5H3L1 26.6L0 24.7ZM21.5 0H29V24.7L27.8 26.8L26 27.5H17.3L21.5 22.2Z" fill="#91bcff"/>
+  <text x="78" y="51" text-anchor="start" font-size="28" fill="#eef5ff" class="bold">Unborrow</text>
+  <text x="884" y="49" text-anchor="end" font-size="17" fill="#91bcff" class="mono">SETTLEMENT  /  28 DEC 2026</text>
+  <path d="M36 75 L884 75" stroke="#465d7a" stroke-width="1.7" stroke-dasharray=".2 6.5"/>
+  <text x="35" y="132" text-anchor="start" font-size="41" fill="#eef5ff" class="bold">Who controls the collateral?</text>
+  <text x="36" y="181" text-anchor="start" font-size="18" fill="#63deb2" class="mono">BLEND  /  STELLAR TESTNET</text>
+  <text x="884" y="181" text-anchor="end" font-size="18" fill="#63deb2" class="mono">OBSERVED</text>
+  <rect x="36" y="203" width="848" height="111" rx="14" fill="#19263a" stroke="#465d7a" stroke-width="1.5"/>
+  <text x="62" y="250" text-anchor="start" font-size="26" fill="#eef5ff" class="bold">Repay USDC</text>
+  <path d="M274 240 L361 240" stroke="#63deb2" stroke-width="2.4"/>
+  <path d="M351 233l10 7 -10 7" stroke="#63deb2" stroke-width="2.4" fill="none"/>
+  <text x="388" y="250" text-anchor="start" font-size="26" fill="#eef5ff" class="bold">Deliver XLM</text>
+  <path d="M592 240 L666 240" stroke="#63deb2" stroke-width="2.4"/>
+  <path d="M656 233l10 7 -10 7" stroke="#63deb2" stroke-width="2.4" fill="none"/>
+  <text x="858" y="250" text-anchor="end" font-size="26" fill="#eef5ff" class="bold">Zero debt</text>
+  <text x="62" y="291" text-anchor="start" font-size="22" fill="#63deb2" class="">One transaction. All three conditions hold together.</text>
+  <text x="36" y="372" text-anchor="start" font-size="18" fill="#91bcff" class="mono">TEMPLAR  /  deJAAA TO STELLAR</text>
+  <text x="884" y="372" text-anchor="end" font-size="18" fill="#91bcff" class="mono">HYPOTHETICAL</text>
+  <text x="36" y="428" text-anchor="start" font-size="29" fill="#eef5ff" class="bold">Dealer</text>
+  <text x="36" y="464" text-anchor="start" font-size="23" fill="#b3c5dc" class="">repays</text>
+  <text x="262" y="428" text-anchor="start" font-size="29" fill="#eef5ff" class="bold">Owner</text>
+  <text x="262" y="464" text-anchor="start" font-size="23" fill="#b3c5dc" class="">delivers</text>
+  <text x="493" y="428" text-anchor="start" font-size="29" fill="#eef5ff" class="bold">HOT</text>
+  <text x="493" y="464" text-anchor="start" font-size="23" fill="#b3c5dc" class="">pays out</text>
+  <text x="720" y="428" text-anchor="start" font-size="29" fill="#eef5ff" class="bold">Dealer</text>
+  <text x="720" y="464" text-anchor="start" font-size="23" fill="#b3c5dc" class="">sells</text>
+  <path d="M180 433 L230 433" stroke="#91bcff" stroke-width="2.5"/>
+  <path d="M220 426l10 7 -10 7" stroke="#91bcff" stroke-width="2.5" fill="none"/>
+  <path d="M407 433 L461 433" stroke="#91bcff" stroke-width="2.5"/>
+  <path d="M451 426l10 7 -10 7" stroke="#91bcff" stroke-width="2.5" fill="none"/>
+  <path d="M626 433 L692 433" stroke="#91bcff" stroke-width="2.5"/>
+  <path d="M682 426l10 7 -10 7" stroke="#91bcff" stroke-width="2.5" fill="none"/>
+  <path d="M36 498 L884 498" stroke="#465d7a" stroke-width="1.7" stroke-dasharray=".2 6.5"/>
+  <text x="36" y="549" text-anchor="start" font-size="24" fill="#91bcff" class="bold">The dealer pays before receiving deJAAA.</text>
+  </g>
+  <g class="narrow">
+  <path transform="translate(36 26)" d="M0 0H7.5V20H18.7L12.8 27.5H3L1 26.6L0 24.7ZM21.5 0H29V24.7L27.8 26.8L26 27.5H17.3L21.5 22.2Z" fill="#91bcff"/>
+  <text x="78" y="51" text-anchor="start" font-size="31" fill="#eef5ff" class="bold">Unborrow</text>
+  <text x="884" y="49" text-anchor="end" font-size="24" fill="#91bcff" class="mono">SETTLEMENT  /  28 DEC 2026</text>
+  <path d="M36 75 L884 75" stroke="#465d7a" stroke-width="1.7" stroke-dasharray=".2 6.5"/>
+  <text x="35" y="132" text-anchor="start" font-size="43" fill="#eef5ff" class="bold">Who controls the collateral?</text>
+  <text x="36" y="181" text-anchor="start" font-size="23" fill="#63deb2" class="mono">BLEND  /  STELLAR TESTNET</text>
+  <text x="884" y="181" text-anchor="end" font-size="23" fill="#63deb2" class="mono">OBSERVED</text>
+  <rect x="36" y="203" width="848" height="111" rx="14" fill="#19263a" stroke="#465d7a" stroke-width="1.5"/>
+  <text x="62" y="250" text-anchor="start" font-size="30" fill="#eef5ff" class="bold">Repay USDC</text>
+  <path d="M274 240 L361 240" stroke="#63deb2" stroke-width="2.4"/>
+  <path d="M351 233l10 7 -10 7" stroke="#63deb2" stroke-width="2.4" fill="none"/>
+  <text x="388" y="250" text-anchor="start" font-size="30" fill="#eef5ff" class="bold">Deliver XLM</text>
+  <path d="M592 240 L666 240" stroke="#63deb2" stroke-width="2.4"/>
+  <path d="M656 233l10 7 -10 7" stroke="#63deb2" stroke-width="2.4" fill="none"/>
+  <text x="858" y="250" text-anchor="end" font-size="30" fill="#eef5ff" class="bold">Zero debt</text>
+  <text x="62" y="291" text-anchor="start" font-size="27" fill="#63deb2" class="">One transaction. All three conditions hold together.</text>
+  <text x="36" y="372" text-anchor="start" font-size="23" fill="#91bcff" class="mono">TEMPLAR  /  deJAAA TO STELLAR</text>
+  <text x="884" y="372" text-anchor="end" font-size="23" fill="#91bcff" class="mono">HYPOTHETICAL</text>
+  <text x="36" y="428" text-anchor="start" font-size="32" fill="#eef5ff" class="bold">Dealer</text>
+  <text x="36" y="464" text-anchor="start" font-size="29" fill="#b3c5dc" class="">repays</text>
+  <text x="262" y="428" text-anchor="start" font-size="32" fill="#eef5ff" class="bold">Owner</text>
+  <text x="262" y="464" text-anchor="start" font-size="29" fill="#b3c5dc" class="">delivers</text>
+  <text x="493" y="428" text-anchor="start" font-size="32" fill="#eef5ff" class="bold">HOT</text>
+  <text x="493" y="464" text-anchor="start" font-size="29" fill="#b3c5dc" class="">pays out</text>
+  <text x="720" y="428" text-anchor="start" font-size="32" fill="#eef5ff" class="bold">Dealer</text>
+  <text x="720" y="464" text-anchor="start" font-size="29" fill="#b3c5dc" class="">sells</text>
+  <path d="M180 433 L230 433" stroke="#91bcff" stroke-width="2.5"/>
+  <path d="M220 426l10 7 -10 7" stroke="#91bcff" stroke-width="2.5" fill="none"/>
+  <path d="M407 433 L461 433" stroke="#91bcff" stroke-width="2.5"/>
+  <path d="M451 426l10 7 -10 7" stroke="#91bcff" stroke-width="2.5" fill="none"/>
+  <path d="M626 433 L692 433" stroke="#91bcff" stroke-width="2.5"/>
+  <path d="M682 426l10 7 -10 7" stroke="#91bcff" stroke-width="2.5" fill="none"/>
+  <path d="M36 498 L884 498" stroke="#465d7a" stroke-width="1.7" stroke-dasharray=".2 6.5"/>
+  <text x="36" y="549" text-anchor="start" font-size="30" fill="#91bcff" class="bold">The dealer pays before receiving deJAAA.</text>
+  </g>
+</svg>

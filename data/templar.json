@@ -1,0 +1,308 @@
+{
+  "network": "NEAR Mainnet",
+  "height": 231067792,
+  "hash": "BLmUjSwxdzekgTASeT7RQ3pgCPFXvpn1EavtWAZ5umhJ",
+  "closedUTC": "2026-12-28T11:57:22.748Z",
+  "registry": "v1.tmplr.near",
+  "tokens": {
+    "deJAAA": {
+      "stellar": "CC64WBDGS6QQP22QTTIACYIXT3WF7BBQEYOQPLTP7GTKYY7PZ74QYGSL",
+      "decimals": 18,
+      "nep245": {
+        "contract_id": "intents.near",
+        "token_id": "nep245:v2_1.omni.hot.tg:1100_111bzQBB66Lr9d7WU1sDna78SqG5x1ZraFjkpPdiYXjHFRnZJUhuV"
+      }
+    },
+    "USDC": {
+      "stellar": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+      "decimals": 7,
+      "nep245": {
+        "contract_id": "intents.near",
+        "token_id": "nep245:v2_1.omni.hot.tg:1100_111bzQBB65GxAPAVoxqmMcgYo5oS3txhqs1Uh1cgahKQUeTUq1TJu"
+      }
+    },
+    "deJTRSY": {
+      "stellar": "CBI7UCH5KGSVQRO5H4SUCZUTZABCITZLRHQQZTWL2TK4RZ72TAR6IHRV",
+      "decimals": 18,
+      "nep245": {
+        "contract_id": "intents.near",
+        "token_id": "nep245:v2_1.omni.hot.tg:1100_111bzQBB5y5yhcUCbDKaCx4zNjEHQbwLAdvwucCecVzC5Ub7uNKEb"
+      }
+    },
+    "CETES": {
+      "stellar": "CAL6ER2TI6CTRAY6BFXWNWA7WTYXUXTQCHUBCIBU5O6KM3HJFG6Z6VXV",
+      "decimals": 7,
+      "nep245": {
+        "contract_id": "intents.near",
+        "token_id": "nep245:v2_1.omni.hot.tg:1100_111bzQBB5uBD3Wrr7pthp8XhJsreEcwTVnmjQ1wpbzkvHLEQf3ygS"
+      }
+    },
+    "USTRY": {
+      "stellar": "CBLV4ATSIWU67CFSQU2NVRKINQIKUZ2ODSZBUJTJ43VJVRSBTZYOPNUR",
+      "decimals": 7,
+      "nep245": {
+        "contract_id": "intents.near",
+        "token_id": "nep245:v2_1.omni.hot.tg:1100_111bzQBB5yT2A5maKJqJQsuNg7BA6VG4S4ZATpqmKYLwYBsfEfh6e"
+      }
+    }
+  },
+  "method": [
+    "list_deployments({offset:0,count:100})",
+    "get_configuration",
+    "get_borrow_asset_metrics",
+    "list_borrow_positions({offset:0,count:100})",
+    "get_borrow_position_pending_interest per position",
+    "get_current_snapshot",
+    "get_finalized_snapshots_len",
+    "view_account per market",
+    "list_finalized_snapshots({offset,count:100}) on the four funded loan books",
+    "get_proxy({id}) on the configured collateral and debt proxies of each funded market",
+    "get_cached_proxy_price({id}) on the configured collateral and debt proxies of each funded market"
+  ],
+  "markets": [
+    {
+      "market": "ixlmdejaaa-ixlmusdc.v1.tmplr.near",
+      "codeHash": "7WUFT7JR2mbKhQkPNedLL3ZZ28arqbwAFFubaMQpRpPW",
+      "collateral": "deJAAA",
+      "borrow": "USDC",
+      "oracle": "proxy-oracle-ixlmdejaaa-ixlmusdc.v1.tmplr.near",
+      "priceMaxAgeSeconds": 60,
+      "minCollateralRatio": "1.19999999999999999999999999999999999999",
+      "liquidationRatio": "1.11111111111111111111111111111111111112",
+      "principal": "0.0000000",
+      "totalPosted": "0.000000000000000000",
+      "positions": []
+    },
+    {
+      "market": "ixlmdejtrsy-ixlmusdc.v1.tmplr.near",
+      "codeHash": "7WUFT7JR2mbKhQkPNedLL3ZZ28arqbwAFFubaMQpRpPW",
+      "collateral": "deJTRSY",
+      "borrow": "USDC",
+      "oracle": "proxy-oracle-ixlmdejtrsy-ixlmusdc.v1.tmplr.near",
+      "priceMaxAgeSeconds": 60,
+      "minCollateralRatio": "1.19999999999999999999999999999999999999",
+      "liquidationRatio": "1.11111111111111111111111111111111111112",
+      "principal": "0.0000000",
+      "totalPosted": "0.000000000000000000",
+      "positions": []
+    },
+    {
+      "market": "ixlmcetes-ixlmusdc.v1.tmplr.near",
+      "codeHash": "7WUFT7JR2mbKhQkPNedLL3ZZ28arqbwAFFubaMQpRpPW",
+      "collateral": "CETES",
+      "borrow": "USDC",
+      "oracle": "proxy-oracle-ixlmcetes-ixlmusdc.v1.tmplr.near",
+      "priceMaxAgeSeconds": 60,
+      "minCollateralRatio": "1.25",
+      "liquidationRatio": "1.1765",
+      "principal": "0.1500000",
+      "totalPosted": "5.0000000",
+      "positions": [
+        {
+          "borrower": "N1",
+          "posted": "2.0000000",
+          "principal": "0.0800000",
+          "interest": "0.0000227",
+          "fees": "0.0000006",
+          "pending": "0.0000000"
+        },
+        {
+          "borrower": "N2",
+          "posted": "3.0000000",
+          "principal": "0.0700000",
+          "interest": "0.0000003",
+          "fees": "0.0000005",
+          "pending": "0.0000000"
+        }
+      ],
+      "principalHistory": {
+        "cutoff": "2026-11-28T11:57:22.748Z",
+        "startingPrincipal": "0.1500000",
+        "observationsAfterCutoffIncludingCurrent": 31,
+        "changes": []
+      }
+    },
+    {
+      "market": "ixlmustry-ixlmusdc.v1.tmplr.near",
+      "codeHash": "7WUFT7JR2mbKhQkPNedLL3ZZ28arqbwAFFubaMQpRpPW",
+      "collateral": "USTRY",
+      "borrow": "USDC",
+      "oracle": "proxy-oracle-ixlmustry-ixlmusdc.v1.tmplr.near",
+      "priceMaxAgeSeconds": 60,
+      "minCollateralRatio": "1.19999999999999999999999999999999999999",
+      "liquidationRatio": "1.11111111111111111111111111111111111112",
+      "principal": "0.0800015",
+      "totalPosted": "0.1900000",
+      "positions": [
+        {
+          "borrower": "N1",
+          "posted": "0.0400000",
+          "principal": "0.0200015",
+          "interest": "0.0000004",
+          "fees": "0.0000001",
+          "pending": "0.0000000"
+        },
+        {
+          "borrower": "N2",
+          "posted": "0.1500000",
+          "principal": "0.0600000",
+          "interest": "0.0000013",
+          "fees": "0.0000004",
+          "pending": "0.0000000"
+        }
+      ],
+      "principalHistory": {
+        "cutoff": "2026-11-28T11:57:22.748Z",
+        "startingPrincipal": "0.0800015",
+        "observationsAfterCutoffIncludingCurrent": 31,
+        "changes": []
+      }
+    },
+    {
+      "market": "ixlmdejaaa-ixlmusdc-1.v1.tmplr.near",
+      "codeHash": "7WUFT7JR2mbKhQkPNedLL3ZZ28arqbwAFFubaMQpRpPW",
+      "collateral": "deJAAA",
+      "borrow": "USDC",
+      "oracle": "proxy-oracle-ixlmdejaaa-ixlmusdc-1.v1.tmplr.near",
+      "priceMaxAgeSeconds": 120,
+      "minCollateralRatio": "1.07",
+      "liquidationRatio": "1.05000000000000000000000000000000000001",
+      "principal": "3199678.9892549",
+      "totalPosted": "3597185.732550495153198621",
+      "positions": [
+        {
+          "borrower": "N3",
+          "posted": "0.852510740794962410",
+          "principal": "0.3700000",
+          "interest": "0.0003422",
+          "fees": "0.0000003",
+          "pending": "0.0000000"
+        },
+        {
+          "borrower": "N4",
+          "posted": "94.500000000000000000",
+          "principal": "91.9100000",
+          "interest": "0.9831144",
+          "fees": "0.0000577",
+          "pending": "0.0000000"
+        },
+        {
+          "borrower": "N5",
+          "posted": "203403.000000000000000000",
+          "principal": "144423.9900000",
+          "interest": "1757.1574121",
+          "fees": "0.0906170",
+          "pending": "0.0000000"
+        },
+        {
+          "borrower": "N6",
+          "posted": "3393621.272879470000000000",
+          "principal": "3055140.1717917",
+          "interest": "32338.3370628",
+          "fees": "0.9474300",
+          "pending": "0.0000000"
+        },
+        {
+          "borrower": "N7",
+          "posted": "6.431830726093088624",
+          "principal": "1.7412205",
+          "interest": "0.0059060",
+          "fees": "0.0000000",
+          "pending": "0.0000000"
+        },
+        {
+          "borrower": "N8",
+          "posted": "59.675329558265147587",
+          "principal": "20.8062427",
+          "interest": "0.2374421",
+          "fees": "0.0000134",
+          "pending": "0.0000000"
+        }
+      ],
+      "principalHistory": {
+        "cutoff": "2026-11-28T11:57:22.748Z",
+        "startingPrincipal": "3199678.6192549",
+        "observationsAfterCutoffIncludingCurrent": 33,
+        "changes": [
+          {
+            "snapshotUTC": "2026-12-17T20:47:11.298Z",
+            "principalChangeUSDC": "0.3700000"
+          }
+        ]
+      },
+      "oracleCache": {
+        "collateral": {
+          "priceUSD": "1.06044237",
+          "publishUTC": "2026-12-28T02:33:30Z",
+          "ageAtBlockSeconds": "33832.748"
+        },
+        "debt": {
+          "priceUSD": "0.99976958",
+          "publishUTC": "2026-12-28T02:33:10Z",
+          "ageAtBlockSeconds": "33852.748"
+        }
+      }
+    },
+    {
+      "market": "ixlmdejtrsy-ixlmusdc-1.v1.tmplr.near",
+      "codeHash": "7WUFT7JR2mbKhQkPNedLL3ZZ28arqbwAFFubaMQpRpPW",
+      "collateral": "deJTRSY",
+      "borrow": "USDC",
+      "oracle": "proxy-oracle-ixlmdejtrsy-ixlmusdc-1.v1.tmplr.near",
+      "priceMaxAgeSeconds": 120,
+      "minCollateralRatio": "1.07",
+      "liquidationRatio": "1.05000000000000000000000000000000000001",
+      "principal": "0.0000000",
+      "totalPosted": "0.000000000000000000",
+      "positions": []
+    },
+    {
+      "market": "ixlmdejaaa-ixlmusdc-2.v1.tmplr.near",
+      "codeHash": "7WUFT7JR2mbKhQkPNedLL3ZZ28arqbwAFFubaMQpRpPW",
+      "collateral": "deJAAA",
+      "borrow": "USDC",
+      "oracle": "proxy-oracle-ixlmdejaaa-ixlmusdc-2.v1.tmplr.near",
+      "priceMaxAgeSeconds": 120,
+      "minCollateralRatio": "1.07",
+      "liquidationRatio": "1.05000000000000000000000000000000000001",
+      "principal": "358000.1900000",
+      "totalPosted": "378557.633729420372709278",
+      "positions": [
+        {
+          "borrower": "N9",
+          "posted": "378557.133729420372709278",
+          "principal": "358000.0000000",
+          "interest": "2221.3094336",
+          "fees": "1.5655505",
+          "pending": "0.0000000"
+        },
+        {
+          "borrower": "N10",
+          "posted": "0.500000000000000000",
+          "principal": "0.1900000",
+          "interest": "0.0009404",
+          "fees": "0.0000009",
+          "pending": "0.0000000"
+        }
+      ],
+      "principalHistory": {
+        "cutoff": "2026-11-28T11:57:22.748Z",
+        "startingPrincipal": "358000.1900000",
+        "observationsAfterCutoffIncludingCurrent": 33,
+        "changes": []
+      },
+      "oracleCache": {
+        "collateral": {
+          "priceUSD": "1.06044237",
+          "publishUTC": "2026-12-28T02:33:30Z",
+          "ageAtBlockSeconds": "33832.748"
+        },
+        "debt": {
+          "priceUSD": "0.99976958",
+          "publishUTC": "2026-12-28T02:33:10Z",
+          "ageAtBlockSeconds": "33852.748"
+        }
+      }
+    }
+  ]
+}

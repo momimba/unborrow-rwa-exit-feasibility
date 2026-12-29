@@ -1,0 +1,421 @@
+{
+  "sushi": {
+    "pool": "CD7ZJUQEJODTJXWJMDJRV7UHCANOBX3FC6KXJV3DMIFX3JXUWMF3U3T5",
+    "token0": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+    "token1": "CC64WBDGS6QQP22QTTIACYIXT3WF7BBQEYOQPLTP7GTKYY7PZ74QYGSL",
+    "ledger": 66235913,
+    "hash": "6e0e0c5b170e73b8e16a933353c1cab8dacf5f1f19b1066839c0b606aaec3b13",
+    "closedUTC": "2026-12-28T15:17:32.000Z",
+    "feeMillionths": 500,
+    "liquidity": "71470684972700457406",
+    "tickSpacing": 10,
+    "slot0": {
+      "sqrt_price_x96": "24458117196681189697262253966604551",
+      "tick": 252815
+    },
+    "tokenBalancesRaw": {
+      "balance0": "21661665317293",
+      "balance1": "1773059003912760844228055"
+    },
+    "wordsReturned": [
+      {
+        "k": [
+          "TickBitmap",
+          98
+        ],
+        "v": "67108864",
+        "last": 64733757,
+        "ttl": 68758122
+      },
+      {
+        "k": [
+          "TickBitmap",
+          99
+        ],
+        "v": "21778071482940061661655974875633165533184",
+        "last": 62729653,
+        "ttl": 0
+      }
+    ],
+    "bitmapWordsRead": [
+      97,
+      98,
+      99,
+      100,
+      101
+    ],
+    "range": {
+      "initializationTx": "c3d9b22d62f9b877075a181e417f6626a1d4715350f6f0fea14548ef4dc077a2",
+      "remainingMintTx": "475d8de58ebdd382484fbb71be326655d3e51dcb2576a77880cb1d8b1b32fb91",
+      "startTick": 251140,
+      "endTick": 254780,
+      "crossedPositionMintTx": "63429b470cab19d18023f2c611b6ef9734184b8a777508f39ec95ecdcd9d14de",
+      "crossedPositionTicks": [
+        252610,
+        252810
+      ],
+      "events": {
+        "init": 1,
+        "mint": 6,
+        "burn": 5,
+        "collect": 4,
+        "swap": 1897,
+        "upgraded": 1
+      },
+      "netMintedLiquidity": "71470684972700457406"
+    },
+    "history": {
+      "pages": 4,
+      "throughUTC": "2026-12-28T15:06:04.262000588Z",
+      "lastSwapUTC": "2026-12-23T23:55:03Z"
+    },
+    "replayCheck": {
+      "initialSqrtPriceX96": "25054144837504793118641380156960632",
+      "eventsChecked": 1897,
+      "ledgers": 853,
+      "orderedInputSHA256": "abdde85b43718a088094bc2bab3e3a7014468434699b5372791be0a35bc26878",
+      "crossingLedger": 64704349,
+      "examples": [
+        {
+          "hash": "ae741f20b257300e577c21ed85316be0cf717b9954702bafc95339331fc0e2db",
+          "ledger": 64700255,
+          "created_at": "2026-09-30T16:50:57Z",
+          "feeXLM": "0.0075199",
+          "inDeJAAA": "50000.000000000000000000",
+          "outUSDC": "52650.2189216",
+          "modelBeforeSqrtPriceX96": "24381648058705124153015675852137321",
+          "modelAfterSqrtPriceX96": "24437047379743711321945271946729348"
+        },
+        {
+          "hash": "d84960a373771f9b54e130fc3a0050f538ef8d40aad2316019ef84835191776e",
+          "ledger": 66155737,
+          "created_at": "2026-12-23T23:55:03Z",
+          "feeXLM": "0.0025563",
+          "inDeJAAA": "48.052307554950330424",
+          "outUSDC": "50.3981851",
+          "modelBeforeSqrtPriceX96": "24457957464084801051655095774918497",
+          "modelAfterSqrtPriceX96": "24458010705389058684075160801731931"
+        }
+      ]
+    }
+  },
+  "etherfuse": {
+    "horizon": {
+      "ledger": 66233549,
+      "hash": "c0f48a0958f23349ae86457e14f0e09068e0828d288a9cba84766bbf1e42db28",
+      "closedUTC": "2026-12-28T12:00:30Z"
+    },
+    "paths": {
+      "CETES": {
+        "contract": "CAL6ER2TI6CTRAY6BFXWNWA7WTYXUXTQCHUBCIBU5O6KM3HJFG6Z6VXV",
+        "flags": {
+          "auth_required": false,
+          "auth_revocable": true,
+          "auth_immutable": false,
+          "auth_clawback_enabled": true
+        },
+        "reference": {
+          "utc": "2026-12-28T12:00:34.442392336+00:00",
+          "currency": "MXN",
+          "fxLocalPerUSD": "19.96700",
+          "local": "1.199260",
+          "usd": "0.060062",
+          "sellFeeBps": 20
+        },
+        "targetUSDC": "522.4419932",
+        "sourceNeeded": "8693.5753942",
+        "wholeHoldingUSDC": "870.0955141",
+        "strictReceiveUTC": "2026-12-28T12:00:35.041Z",
+        "strictSendUTC": "2026-12-28T12:00:35.104Z",
+        "dailyUSDCAndTrades": [
+          [
+            "2026-12-21",
+            "13493.6503305",
+            894
+          ],
+          [
+            "2026-12-22",
+            "6234.7045312",
+            1310
+          ],
+          [
+            "2026-12-23",
+            "36167.7651503",
+            1082
+          ],
+          [
+            "2026-12-24",
+            "16242.0077869",
+            1336
+          ],
+          [
+            "2026-12-25",
+            "1098.5710724",
+            658
+          ],
+          [
+            "2026-12-26",
+            "483.6633808",
+            607
+          ],
+          [
+            "2026-12-27",
+            "10440.2453204",
+            624
+          ]
+        ]
+      },
+      "USTRY": {
+        "contract": "CBLV4ATSIWU67CFSQU2NVRKINQIKUZ2ODSZBUJTJ43VJVRSBTZYOPNUR",
+        "flags": {
+          "auth_required": false,
+          "auth_revocable": true,
+          "auth_immutable": false,
+          "auth_clawback_enabled": true
+        },
+        "reference": {
+          "utc": "2026-12-28T12:00:34.442392336+00:00",
+          "currency": "USD",
+          "fxLocalPerUSD": "1",
+          "local": "1.085061",
+          "usd": "1.085061",
+          "sellFeeBps": 5
+        },
+        "targetUSDC": "522.4419932",
+        "sourceNeeded": "481.6093529",
+        "wholeHoldingUSDC": "504.8498730",
+        "strictReceiveUTC": "2026-12-28T12:00:35.796Z",
+        "strictSendUTC": "2026-12-28T12:00:35.855Z",
+        "dailyUSDCAndTrades": [
+          [
+            "2026-12-21",
+            "113.0601922",
+            814
+          ],
+          [
+            "2026-12-22",
+            "760.5614860",
+            2811
+          ],
+          [
+            "2026-12-23",
+            "309.0214665",
+            1703
+          ],
+          [
+            "2026-12-24",
+            "501.7026400",
+            1875
+          ],
+          [
+            "2026-12-25",
+            "83.7313462",
+            1022
+          ],
+          [
+            "2026-12-26",
+            "310.9698307",
+            722
+          ],
+          [
+            "2026-12-27",
+            "97.0033364",
+            737
+          ]
+        ]
+      },
+      "TESOURO": {
+        "contract": "CD6M4R2322BYCY2LNWM74PEBQAQ63SA3DUJLI3L4225U4ZVCLMSCBCIS",
+        "flags": {
+          "auth_required": false,
+          "auth_revocable": true,
+          "auth_immutable": false,
+          "auth_clawback_enabled": true
+        },
+        "reference": {
+          "utc": "2026-12-28T12:00:34.442392336+00:00",
+          "currency": "BRL",
+          "fxLocalPerUSD": "5.64932",
+          "local": "1.297594",
+          "usd": "0.229690",
+          "sellFeeBps": 40
+        },
+        "targetUSDC": "522.4419932",
+        "sourceNeeded": "2275.5381940",
+        "wholeHoldingUSDC": "470.5805961",
+        "strictReceiveUTC": "2026-12-28T12:00:36.283Z",
+        "strictSendUTC": "2026-12-28T12:00:36.312Z",
+        "dailyUSDCAndTrades": [
+          [
+            "2026-12-21",
+            "5190.9767626",
+            202
+          ],
+          [
+            "2026-12-22",
+            "764.5910636",
+            240
+          ],
+          [
+            "2026-12-23",
+            "3396.6952984",
+            160
+          ],
+          [
+            "2026-12-24",
+            "491.9904078",
+            216
+          ],
+          [
+            "2026-12-25",
+            "24.4432153",
+            109
+          ],
+          [
+            "2026-12-26",
+            "91.9577505",
+            93
+          ],
+          [
+            "2026-12-27",
+            "84.5986972",
+            117
+          ]
+        ]
+      }
+    }
+  },
+  "aquarius": {
+    "ledger": 66233739,
+    "hash": "2f76745d8c7d4bef5f8b5c12d632af2f0581aebbca73190aad0bb6ec87e7c470",
+    "closedUTC": "2026-12-28T12:16:20Z",
+    "cetes": {
+      "contract": "CCKGQSQG5JLZBMYMB4HT6M4H7FUC3NK5C75MIHN6627LRAY5B2SYL2AD",
+      "tokenReserve": "18499543.6532640",
+      "usdcReserve": "1112194.0026794",
+      "feeBps": 10
+    }
+  },
+  "otherVenues": {
+    "dateUTC": "2026-12-28",
+    "oneClick": {
+      "count": 235,
+      "stellar": [
+        {
+          "symbol": "XLM",
+          "assetId": "nep245:v2_1.omni.hot.tg:1100_111bzQBB5v7AhLyPMDwS8uJgQV24KaAPXtwyVWu2KXbbfQU6NXRCz",
+          "decimals": 7
+        },
+        {
+          "symbol": "USDC",
+          "assetId": "nep245:v2_1.omni.hot.tg:1100_111bzQBB65GxAPAVoxqmMcgYo5oS3txhqs1Uh1cgahKQUeTUq1TJu",
+          "decimals": 7
+        }
+      ],
+      "deJAAAMatches": 0
+    },
+    "aquarius": {
+      "uniquePools": 388,
+      "pages": 39,
+      "endUTC": "2026-12-28T15:11:23.477784+00:00",
+      "matches": [],
+      "openOrdersChecked": 3,
+      "matchesOnEitherSide": 0
+    },
+    "soroswap": {
+      "asOf": "2026-12-28T15:06:00.59468027Z",
+      "matches": 0
+    },
+    "stellarIndex": {
+      "firstEventUTC": "2025-12-01T19:27:23Z",
+      "lastEventUTC": "2026-12-23T23:55:03Z",
+      "accessedUTC": "2026-12-28T15:06:05.286198497Z",
+      "eventCounts": {
+        "transfer": 2121,
+        "mint": 13,
+        "admin_transfer_completed": 1,
+        "admin_transfer_initiated": 1,
+        "role_granted": 8,
+        "burn": 1
+      },
+      "transferEventsInPoolTransactions": 1956,
+      "hotTransferEvents": 92,
+      "otherTransferOrBurnEvents": 74,
+      "uniqueOtherTxs": 73,
+      "otherMethodCounts": {
+        "submit": 8,
+        "execute": 2,
+        "transfer": 54,
+        "supply": 6,
+        "withdraw": 2,
+        "vote": 1
+      },
+      "bothAssets": [
+        {
+          "hash": "6016e9543caa7c23727de74cca88e5ea03922992b3d6ac3172b63a7aec3cbf7f",
+          "utc": "2026-12-20T18:11:23Z",
+          "events": [
+            "repay",
+            "withdraw_collateral",
+            "transfer",
+            "transfer",
+            "transfer"
+          ],
+          "sourceNetUSDC": "-0.2064298",
+          "sourceNetDeJAAA": "0.206922700000000000"
+        },
+        {
+          "hash": "f9c9441655cf87b742242aef8cbfa996ad64ea87a8904b11d694b7358f3482fe",
+          "utc": "2026-12-20T17:15:48Z",
+          "events": [
+            "supply_collateral",
+            "borrow",
+            "transfer",
+            "transfer"
+          ],
+          "sourceNetUSDC": "1.0066637",
+          "sourceNetDeJAAA": "-1.000000000000000000"
+        },
+        {
+          "hash": "e9143b5859128b8b2424db3252e6ef7d0e471154126eff283a67bd30724432ad",
+          "utc": "2026-12-19T04:37:12Z",
+          "events": [
+            "fill_auction",
+            "repay",
+            "withdraw_collateral",
+            "transfer",
+            "transfer",
+            "transfer"
+          ],
+          "sourceNetUSDC": "-0.1929162",
+          "sourceNetDeJAAA": "0.199573304870673435"
+        },
+        {
+          "hash": "4e9f5944985b404be07223493c58c4532c96ea382bbc18b3c9962b4f1bdc9005",
+          "utc": "2026-12-19T02:43:36Z",
+          "events": [
+            "supply_collateral",
+            "borrow",
+            "withdraw_collateral",
+            "transfer",
+            "transfer",
+            "transfer"
+          ],
+          "sourceNetUSDC": "15.5345340",
+          "sourceNetDeJAAA": "-15.431778259965595483"
+        }
+      ],
+      "burn": {
+        "hash": "bb66562666005d74c75e92e40ec2d64916ec7a0ef188d8c12f031b1d31ea8457",
+        "utc": "2026-08-24T11:23:55Z",
+        "deJAAA": "2.000000000000000000",
+        "topics": [
+          "vote",
+          "burn",
+          "inv_ok",
+          "proposal_event"
+        ]
+      }
+    }
+  }
+}

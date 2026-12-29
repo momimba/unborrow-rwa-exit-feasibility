@@ -1,0 +1,122 @@
+{
+  "blend": {
+    "statuses": {
+      "on ice": 10,
+      "frozen": 6,
+      "active": 1,
+      "setup": 13
+    },
+    "generations": {
+      "v2": 12,
+      "v1": 17,
+      "v2.1": 1
+    },
+    "unique": 30,
+    "rates": 20,
+    "position_rows": 77,
+    "debtor_rows": 39,
+    "loans": [
+      {
+        "pool": "Orbit",
+        "debt_asset": "oUSD",
+        "debt": "7.0566342",
+        "collateral": {
+          "CETES": "239.8423577"
+        }
+      },
+      {
+        "pool": "Etherfuse",
+        "debt_asset": "USDC",
+        "debt": "522.4419932",
+        "collateral": {
+          "CETES": "14478.6235747",
+          "USTRY": "465.3921848",
+          "TESOURO": "2049.6517005"
+        }
+      }
+    ],
+    "excluded_bond_posters": [
+      {
+        "pool": "YieldBlox",
+        "debt_asset": "EURC",
+        "debt": "6.1940008",
+        "collateral": {
+          "XLM": "10.3479481",
+          "USDC": "8.9332562",
+          "EURC": "5.4563013",
+          "USTRY": "0.0063362",
+          "CETES": "13.7049312"
+        },
+        "reason": "zero credit for bonds"
+      },
+      {
+        "pool": "Etherfuse",
+        "debt_asset": "USTRY",
+        "debt": "3.1024864",
+        "collateral": {
+          "USDC": "10.1712225",
+          "CETES": "0.0000007",
+          "USTRY": "0.0000190"
+        },
+        "reason": "mixed collateral"
+      }
+    ]
+  },
+  "blend_model": {
+    "gross_usdc": "2.6122100",
+    "expenses_usdc": "1.5152853",
+    "break_even_cetes": "8762.6031645",
+    "flash_repayment": "522.4419933",
+    "flash_cetes": "8702.7620537"
+  },
+  "templar": {
+    "markets": 7,
+    "accounts": 10,
+    "positions": 12,
+    "principal": "3557679.4092564",
+    "liability": "3594000.0446061",
+    "top_three": "3557564.1617917",
+    "top_pct": "99.9968",
+    "rest": "115.2474647",
+    "by_asset": {
+      "CETES": "0.1500000",
+      "USTRY": "0.0800015",
+      "deJAAA": "3557679.1792549",
+      "deJTRSY": "0.0000000"
+    },
+    "samples": 128,
+    "changes": 1,
+    "change": "0.3700000"
+  },
+  "bridge": {
+    "count": 19,
+    "refuel": 16,
+    "refuel_one_bp": 15,
+    "sum_dejaaa": "1548.137763420976131408",
+    "max_dejaaa": "965.903400000000000000",
+    "seconds_min_median_max": [
+      "9.12",
+      "13.85",
+      "258.83"
+    ]
+  },
+  "replay": {
+    "swaps": 1897,
+    "ledgers": 853,
+    "sales": 917,
+    "max_sale": "52650.2189216",
+    "last_30_days": "16245.4564237"
+  },
+  "pricing": {
+    "nav_usd": "1.06070861270434",
+    "spot_usdc": "1.0493325",
+    "below_bp": "107.25",
+    "cash_usdc": "2166166.5317293",
+    "to_edge_dejaaa": "2278250.681233120542352689",
+    "cap_usdc": "2165908.3210235",
+    "smaller_principal": "502423.9900000"
+  },
+  "keyring": {
+    "unassigned_usdc": "0.000001"
+  }
+}

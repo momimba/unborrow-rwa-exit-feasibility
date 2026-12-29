@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="535" viewBox="0 0 920 535" role="img" aria-labelledby="name detail" lang="en">
+ <title id="name">Only two frozen Blend loans pass the bond collateral test</title>
+ <desc id="detail">The 30 deployments consist of one active pool, ten on ice, six frozen and thirteen in setup. The only active pool lists XLM, USDC and EURC. In the frozen group, Etherfuse has 522.4419932 USDC of qualifying debt and Orbit has 7.0566342 oUSD. The debts are denominated in different assets.</desc>
+ <style>
+  svg {max-width:100%;height:auto}
+  text {font-family:"Overused Grotesk",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+  .bold {font-weight:650;letter-spacing:-.02em}
+  .mono {font-family:"LT Superior Mono",ui-monospace,Menlo,Consolas,monospace;font-weight:600;letter-spacing:.025em}
+  path {stroke-linejoin:round;stroke-linecap:round}
+  .narrow {display:none}
+  @media (max-width:620px) {.wide {display:none} .narrow {display:inline}}
+ </style>
+ <rect width="920" height="535" rx="16" fill="#111b2b"/>
+  <g class="wide">
+  <path transform="translate(36 26)" d="M0 0H7.5V20H18.7L12.8 27.5H3L1 26.6L0 24.7ZM21.5 0H29V24.7L27.8 26.8L26 27.5H17.3L21.5 22.2Z" fill="#91bcff"/>
+  <text x="78" y="51" text-anchor="start" font-size="28" fill="#eef5ff" class="bold">Unborrow</text>
+  <text x="884" y="49" text-anchor="end" font-size="17" fill="#91bcff" class="mono">BLEND  /  STELLAR MAINNET  /  28 DEC 2026</text>
+  <path d="M36 75 L884 75" stroke="#465d7a" stroke-width="1.7" stroke-dasharray=".2 6.5"/>
+  <text x="35" y="132" text-anchor="start" font-size="41" fill="#eef5ff" class="bold">Two qualifying loans in frozen pools</text>
+  <text x="36" y="174" text-anchor="start" font-size="23" fill="#b3c5dc" class="">30 deployments   /   17 V1, 12 V2, 1 V2.1</text>
+  <path d="M36 199 L884 199" stroke="#465d7a" stroke-width="1.7" stroke-dasharray=".2 6.5"/>
+  <text x="36" y="239" text-anchor="start" font-size="17" fill="#91bcff" class="mono">POOL STATUS</text>
+  <text x="512" y="239" text-anchor="start" font-size="17" fill="#91bcff" class="mono">QUALIFYING DEBT</text>
+  <path d="M485 222 L485 447" stroke="#465d7a" stroke-width="1.7" stroke-dasharray=".2 6.5"/>
+  <text x="36" y="288" text-anchor="start" font-size="24" fill="#63deb2" class="bold">Active</text>
+  <text x="200" y="288" text-anchor="end" font-size="25" fill="#eef5ff" class="bold">1</text>
+  <circle cx="231" cy="279" r="5.8" fill="#63deb2"/>
+  <text x="36" y="337" text-anchor="start" font-size="24" fill="#b3c5dc" class="">On ice</text>
+  <text x="200" y="337" text-anchor="end" font-size="25" fill="#eef5ff" class="bold">10</text>
+  <circle cx="231" cy="328" r="5.8" fill="#91bcff"/>
+  <circle cx="249" cy="328" r="5.8" fill="#91bcff"/>
+  <circle cx="267" cy="328" r="5.8" fill="#91bcff"/>
+  <circle cx="285" cy="328" r="5.8" fill="#91bcff"/>
+  <circle cx="303" cy="328" r="5.8" fill="#91bcff"/>
+  <circle cx="321" cy="328" r="5.8" fill="#91bcff"/>
+  <circle cx="339" cy="328" r="5.8" fill="#91bcff"/>
+  <circle cx="357" cy="328" r="5.8" fill="#91bcff"/>
+  <circle cx="375" cy="328" r="5.8" fill="#91bcff"/>
+  <circle cx="393" cy="328" r="5.8" fill="#91bcff"/>
+  <text x="36" y="386" text-anchor="start" font-size="24" fill="#eef5ff" class="bold">Frozen</text>
+  <text x="200" y="386" text-anchor="end" font-size="25" fill="#eef5ff" class="bold">6</text>
+  <circle cx="231" cy="377" r="5.8" fill="#eef5ff"/>
+  <circle cx="249" cy="377" r="5.8" fill="#eef5ff"/>
+  <circle cx="267" cy="377" r="5.8" fill="#eef5ff"/>
+  <circle cx="285" cy="377" r="5.8" fill="#eef5ff"/>
+  <circle cx="303" cy="377" r="5.8" fill="#eef5ff"/>
+  <circle cx="321" cy="377" r="5.8" fill="#eef5ff"/>
+  <text x="36" y="435" text-anchor="start" font-size="24" fill="#b3c5dc" class="">Setup</text>
+  <text x="200" y="435" text-anchor="end" font-size="25" fill="#eef5ff" class="bold">13</text>
+  <circle cx="231" cy="426" r="5.8" fill="#748cab"/>
+  <circle cx="249" cy="426" r="5.8" fill="#748cab"/>
+  <circle cx="267" cy="426" r="5.8" fill="#748cab"/>
+  <circle cx="285" cy="426" r="5.8" fill="#748cab"/>
+  <circle cx="303" cy="426" r="5.8" fill="#748cab"/>
+  <circle cx="321" cy="426" r="5.8" fill="#748cab"/>
+  <circle cx="339" cy="426" r="5.8" fill="#748cab"/>
+  <circle cx="357" cy="426" r="5.8" fill="#748cab"/>
+  <circle cx="375" cy="426" r="5.8" fill="#748cab"/>
+  <circle cx="393" cy="426" r="5.8" fill="#748cab"/>
+  <circle cx="411" cy="426" r="5.8" fill="#748cab"/>
+  <circle cx="429" cy="426" r="5.8" fill="#748cab"/>
+  <circle cx="447" cy="426" r="5.8" fill="#748cab"/>
+  <text x="512" y="285" text-anchor="start" font-size="22" fill="#b3c5dc" class="bold">Etherfuse</text>
+  <text x="511" y="330" text-anchor="start" font-size="40" fill="#91bcff" class="bold">522.44 USDC</text>
+  <text x="512" y="383" text-anchor="start" font-size="22" fill="#b3c5dc" class="bold">Orbit</text>
+  <text x="511" y="428" text-anchor="start" font-size="40" fill="#91bcff" class="bold">7.06 oUSD</text>
+  <path d="M36 462 L884 462" stroke="#465d7a" stroke-width="1.7" stroke-dasharray=".2 6.5"/>
+  <text x="36" y="509" text-anchor="start" font-size="22" fill="#63deb2" class="bold">Active pool</text>
+  <text x="884" y="509" text-anchor="end" font-size="22" fill="#eef5ff" class="bold">Fixed V2.1 lists XLM, USDC and EURC</text>
+  </g>
+  <g class="narrow">
+  <path transform="translate(36 26)" d="M0 0H7.5V20H18.7L12.8 27.5H3L1 26.6L0 24.7ZM21.5 0H29V24.7L27.8 26.8L26 27.5H17.3L21.5 22.2Z" fill="#91bcff"/>
+  <text x="78" y="51" text-anchor="start" font-size="31" fill="#eef5ff" class="bold">Unborrow</text>
+  <text x="884" y="49" text-anchor="end" font-size="24" fill="#91bcff" class="mono">BLEND  /  28 DEC 2026</text>
+  <path d="M36 75 L884 75" stroke="#465d7a" stroke-width="1.7" stroke-dasharray=".2 6.5"/>
+  <text x="35" y="132" text-anchor="start" font-size="43" fill="#eef5ff" class="bold">Two qualifying loans in frozen pools</text>
+  <text x="36" y="174" text-anchor="start" font-size="30" fill="#b3c5dc" class="">30 deployments   /   17 V1, 12 V2, 1 V2.1</text>
+  <path d="M36 199 L884 199" stroke="#465d7a" stroke-width="1.7" stroke-dasharray=".2 6.5"/>
+  <text x="36" y="239" text-anchor="start" font-size="24" fill="#91bcff" class="mono">POOL STATUS</text>
+  <text x="512" y="239" text-anchor="start" font-size="24" fill="#91bcff" class="mono">QUALIFYING DEBT</text>
+  <path d="M485 222 L485 447" stroke="#465d7a" stroke-width="1.7" stroke-dasharray=".2 6.5"/>
+  <text x="36" y="288" text-anchor="start" font-size="31" fill="#63deb2" class="bold">Active</text>
+  <text x="200" y="288" text-anchor="end" font-size="30" fill="#eef5ff" class="bold">1</text>
+  <circle cx="231" cy="279" r="5.8" fill="#63deb2"/>
+  <text x="36" y="337" text-anchor="start" font-size="31" fill="#b3c5dc" class="">On ice</text>
+  <text x="200" y="337" text-anchor="end" font-size="30" fill="#eef5ff" class="bold">10</text>
+  <circle cx="231" cy="328" r="5.8" fill="#91bcff"/>
+  <circle cx="249" cy="328" r="5.8" fill="#91bcff"/>
+  <circle cx="267" cy="328" r="5.8" fill="#91bcff"/>
+  <circle cx="285" cy="328" r="5.8" fill="#91bcff"/>
+  <circle cx="303" cy="328" r="5.8" fill="#91bcff"/>
+  <circle cx="321" cy="328" r="5.8" fill="#91bcff"/>
+  <circle cx="339" cy="328" r="5.8" fill="#91bcff"/>
+  <circle cx="357" cy="328" r="5.8" fill="#91bcff"/>
+  <circle cx="375" cy="328" r="5.8" fill="#91bcff"/>
+  <circle cx="393" cy="328" r="5.8" fill="#91bcff"/>
+  <text x="36" y="386" text-anchor="start" font-size="31" fill="#eef5ff" class="bold">Frozen</text>
+  <text x="200" y="386" text-anchor="end" font-size="30" fill="#eef5ff" class="bold">6</text>
+  <circle cx="231" cy="377" r="5.8" fill="#eef5ff"/>
+  <circle cx="249" cy="377" r="5.8" fill="#eef5ff"/>
+  <circle cx="267" cy="377" r="5.8" fill="#eef5ff"/>
+  <circle cx="285" cy="377" r="5.8" fill="#eef5ff"/>
+  <circle cx="303" cy="377" r="5.8" fill="#eef5ff"/>
+  <circle cx="321" cy="377" r="5.8" fill="#eef5ff"/>
+  <text x="36" y="435" text-anchor="start" font-size="31" fill="#b3c5dc" class="">Setup</text>
+  <text x="200" y="435" text-anchor="end" font-size="30" fill="#eef5ff" class="bold">13</text>
+  <circle cx="231" cy="426" r="5.8" fill="#748cab"/>
+  <circle cx="249" cy="426" r="5.8" fill="#748cab"/>
+  <circle cx="267" cy="426" r="5.8" fill="#748cab"/>
+  <circle cx="285" cy="426" r="5.8" fill="#748cab"/>
+  <circle cx="303" cy="426" r="5.8" fill="#748cab"/>
+  <circle cx="321" cy="426" r="5.8" fill="#748cab"/>
+  <circle cx="339" cy="426" r="5.8" fill="#748cab"/>
+  <circle cx="357" cy="426" r="5.8" fill="#748cab"/>
+  <circle cx="375" cy="426" r="5.8" fill="#748cab"/>
+  <circle cx="393" cy="426" r="5.8" fill="#748cab"/>
+  <circle cx="411" cy="426" r="5.8" fill="#748cab"/>
+  <circle cx="429" cy="426" r="5.8" fill="#748cab"/>
+  <circle cx="447" cy="426" r="5.8" fill="#748cab"/>
+  <text x="512" y="285" text-anchor="start" font-size="29" fill="#b3c5dc" class="bold">Etherfuse</text>
+  <text x="511" y="330" text-anchor="start" font-size="42" fill="#91bcff" class="bold">522.44 USDC</text>
+  <text x="512" y="383" text-anchor="start" font-size="29" fill="#b3c5dc" class="bold">Orbit</text>
+  <text x="511" y="428" text-anchor="start" font-size="42" fill="#91bcff" class="bold">7.06 oUSD</text>
+  <path d="M36 462 L884 462" stroke="#465d7a" stroke-width="1.7" stroke-dasharray=".2 6.5"/>
+  <text x="36" y="509" text-anchor="start" font-size="29" fill="#63deb2" class="bold">Active pool</text>
+  <text x="884" y="509" text-anchor="end" font-size="28" fill="#eef5ff" class="bold">Fixed V2.1 lists XLM, USDC and EURC</text>
+  </g>
+</svg>

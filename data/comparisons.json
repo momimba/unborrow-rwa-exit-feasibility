@@ -1,0 +1,145 @@
+{
+  "observedUTC": "2026-12-28",
+  "stellarTestnet": {
+    "unborrow": {
+      "tx": "69bef9f2790e9b7e06f3f00eae9aaf90273141bf3efea6d371207067a45c15ae",
+      "ledger": 6457170,
+      "utc": "2026-12-26T18:25:10.000Z",
+      "status": "SUCCESS",
+      "entry": "execute_close",
+      "contract": "CBOIJK3VPENMIU7F7DY75V3UVL4JDOGITTY5MXZOLXS4DJYZ5VY7ENTC",
+      "pool": "CB3447A446DY3USGWPIDXTNQHF5EX24XDQA2EN6TAZP62JTPBTNOA52Q",
+      "expectedDebtShares": "9692905",
+      "capUSDC": "1.0050000",
+      "netUSDC": "1.0000035",
+      "refundUSDC": "0.0049965",
+      "payoutXLM": "2.4500000",
+      "after": {
+        "collateral": {
+          "0": "82108555"
+        },
+        "liabilities": {},
+        "supply": {}
+      }
+    },
+    "octarine": [
+      {
+        "tx": "caa1b19659196988eb7c57203bd452e2540211238af6d5ce678f1b935beb3449",
+        "utc": "2026-10-30T11:09:25Z",
+        "ledger": 5466985,
+        "entry": "fill_rfq_order",
+        "contract": "CBGT6NPOUMWCT6K352PLCMVD3RAGXT54ZTGIKJY53RZL4QTM3SZSV2UV",
+        "success": true
+      },
+      {
+        "tx": "52aa83f44d75bc729b7c29a4f769351c199b9578d769c23415862ad3b3e09585",
+        "utc": "2026-10-30T11:13:50Z",
+        "ledger": 5467038,
+        "entry": "fill",
+        "contract": "CCMJOSXZRPFAUDBAFQOUV6WPIMSFRIDDAGNPI3HNU77YDWOXKBRZHVCG",
+        "success": true,
+        "balanceChangesUSDC": {
+          "fromBlendToVault": "32.2127762",
+          "vaultToAggregator": "75.3934418",
+          "fee": "0.3769672",
+          "netViaRouterToSeller": "75.0164746"
+        }
+      },
+      {
+        "tx": "9126145f713e703c5634a13d87b44e455a1c56a54ae288e03c7182c473501b39",
+        "utc": "2026-10-30T11:13:35Z",
+        "ledger": 5467035,
+        "entry": "allocate",
+        "contract": "CDHCYSKTUC5E3HVWMERRSBTHCQO2C4IFNLDN4WG2P4FL253RKLDYBWBC",
+        "success": true,
+        "allocatedUSDC": "43.1806655"
+      },
+      {
+        "tx": "25dbd7f7026fa4c83a882a3ea67de7906d29a35d50603b50ade1deb245c517d0",
+        "utc": "2026-10-30T11:05:15Z",
+        "ledger": 5466935,
+        "entry": "settle_manual",
+        "contract": "CDR5AR3SKI5Q5F2NUKN4OYK5ZWGJNWQG4KSS6ZCFI7E3KSE7KDYVXOUH",
+        "success": true
+      }
+    ],
+    "octarineInstanceLedger": 6487135,
+    "octarineInstances": [
+      {
+        "role": "Octarine RFQ",
+        "id": "CBGT6NPOUMWCT6K352PLCMVD3RAGXT54ZTGIKJY53RZL4QTM3SZSV2UV",
+        "liveUntil": 0
+      },
+      {
+        "role": "Octarine router",
+        "id": "CCMJOSXZRPFAUDBAFQOUV6WPIMSFRIDDAGNPI3HNU77YDWOXKBRZHVCG",
+        "liveUntil": 0
+      },
+      {
+        "role": "Octarine aggregator",
+        "id": "CAM3BHUNJZYMYX5YZFWGT3NOEG55XO6IDAXAEESUBFZIMG5GVR5EEQLV",
+        "liveUntil": 0
+      },
+      {
+        "role": "Octarine LP facility",
+        "id": "CB7HJZAUK2P2KU42WT2RCKNLXZHXERSRS3PYQRCWMNPK3DKHIRIZ5VWY",
+        "liveUntil": 0
+      }
+    ]
+  },
+  "stellarMainnet": {
+    "octarineSameIDCheck": {
+      "ledger": 66233570,
+      "found": 0
+    },
+    "flash": {
+      "hash": "a5c7a80b5fa0a80ca401b952797bc344dbc89a40775ade0706fec9cc43d2141d",
+      "ledger": 66229425,
+      "utc": "2026-12-28T06:16:48.000Z",
+      "contract": "CBAKAZUEJBAFA2DCGBRS2WKJT3FNIMJBHTFL76AY7XMAVEINQNNIQWAO",
+      "eventsRaw": [
+        [
+          "flash_loan",
+          [
+            "9252623589",
+            "9046702800"
+          ]
+        ],
+        [
+          "repay",
+          [
+            "9252623590",
+            "9046702800"
+          ]
+        ]
+      ],
+      "asset": "USDC"
+    }
+  },
+  "ethereumMainnet": {
+    "keyringSale": {
+      "tx": "0xc7389b1ff814f514e10f9c6aba0102d1a3f570babefc5abe05fa1e674d80dfd2",
+      "block": 26056072,
+      "status": 1,
+      "buyerFundingUSDC": "98605.829844",
+      "repayUSDC": "59540.977187",
+      "sellerNetUSDC": "39015.549742",
+      "feeLegUSDC": "49.302914",
+      "controllerDisabled": true,
+      "buyerReceivesMglobal": "96868.034083013450458618"
+    },
+    "keyringRequest": {
+      "tx": "0x7be694bb3686aec0a5c236b66bb21d58fc692e12b7c758229b3e1fefec31c5c9",
+      "block": 26043722,
+      "status": 1,
+      "requestId": "0x9ddbec9b3774138f544195097c3c96b9eda5382542527e5281d925a869416c30",
+      "receiptNFT": "2"
+    },
+    "keyringFinalized": {
+      "tx": "0x4fded6026a308ed678158cfcffc1228ae4ff0161cb6da2dbd5cb4a91ac90906b",
+      "block": 26299889,
+      "status": 1,
+      "requestId": "0x9ddbec9b3774138f544195097c3c96b9eda5382542527e5281d925a869416c30"
+    }
+  }
+}

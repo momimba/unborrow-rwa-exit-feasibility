@@ -1,0 +1,24 @@
+Unborrow RWA Exit Feasibility: Blend and Templar
+Evidence dated 28 December 2026
+
+The original research text, diagrams, selection and arrangement of public
+data, calculations and verification scripts in this package are licensed
+under the Apache License, Version 2.0. See LICENSE.
+
+These findings describe selected public records and conditional models.
+They do not certify solvency, legal eligibility, settlement safety, current
+liquidity or a future price. No issuer or protocol endorsement is implied.
+
+The visual reference is the published Unborrow Guard Research report
+and diagrams by momimba, revision 6108ed986c68d10b5be6b4d1981c32dd3a759b08.
+This study has its own text, figures, snapshot extracts and calculations.
+
+The PDF embeds document subsets of Overused Grotesk by Bao Nguyen
+(RandomMaerks) and LT Superior Mono by LyonsType under the SIL Open
+Font License 1.1. LT Superior Mono is a Reserved Font Name. The SVGs use
+local font fallbacks. No standalone font files are included.
+
+Project names and marks belong to their respective owners. Third-party
+sources credited in SOURCES.md, underlying public records and external
+software retain their original terms. This license grants no rights in
+those materials, brand marks or the underlying Unborrow software.

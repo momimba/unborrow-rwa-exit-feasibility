@@ -1,0 +1,226 @@
+{
+  "near": {
+    "height": 231067792,
+    "hash": "BLmUjSwxdzekgTASeT7RQ3pgCPFXvpn1EavtWAZ5umhJ",
+    "closedUTC": "2026-12-28T11:57:22.748Z",
+    "bridgeChainId": 1100,
+    "custodyViews": [
+      {
+        "account": "intents.near",
+        "fn": "mt_supply",
+        "args": {
+          "token_id": "nep245:v2_1.omni.hot.tg:1100_111bzQBB66Lr9d7WU1sDna78SqG5x1ZraFjkpPdiYXjHFRnZJUhuV"
+        },
+        "value": "4009206363801836904265603"
+      },
+      {
+        "account": "v2_1.omni.hot.tg",
+        "fn": "mt_supply",
+        "args": {
+          "token_id": "1100_111bzQBB66Lr9d7WU1sDna78SqG5x1ZraFjkpPdiYXjHFRnZJUhuV"
+        },
+        "value": "4009206618131046167289518"
+      },
+      {
+        "account": "v2_1.omni.hot.tg",
+        "fn": "mt_balance_of",
+        "args": {
+          "account_id": "intents.near",
+          "token_id": "1100_111bzQBB66Lr9d7WU1sDna78SqG5x1ZraFjkpPdiYXjHFRnZJUhuV"
+        },
+        "value": "4009206463801836904265603"
+      }
+    ],
+    "intentsNearFeePips": 1,
+    "deployments": [
+      {
+        "market": "ixlmdejaaa-ixlmusdc-1.v1.tmplr.near",
+        "intentsDeJAAAraw": "3597185732550495153198621",
+        "registryAtDeployment": {
+          "version_key": "v1.3.0",
+          "code_hash": "5NKzRJBdN8dwVScdwrjP8C2FHwVvXA3msts7jVk4WNza",
+          "block_height": "210063073"
+        },
+        "currentCodeHash": "7WUFT7JR2mbKhQkPNedLL3ZZ28arqbwAFFubaMQpRpPW",
+        "october": {
+          "txHash": "VmJUCttpp2EWNDPmAMBX8TmgxiU61rQp12DRfwxut8Q",
+          "height": "219094513",
+          "code_hash": "7WUFT7JR2mbKhQkPNedLL3ZZ28arqbwAFFubaMQpRpPW",
+          "method": "DEPLOY_CONTRACT",
+          "status": true
+        },
+        "reportedVersion": "1.6.0",
+        "reportedRevision": "07e20fc79d711cea39cd9c55fc7f1f5aa0f5a1c2"
+      },
+      {
+        "market": "ixlmdejaaa-ixlmusdc-2.v1.tmplr.near",
+        "intentsDeJAAAraw": "378557633729420372709278",
+        "registryAtDeployment": {
+          "version_key": "v1.3.0",
+          "code_hash": "5NKzRJBdN8dwVScdwrjP8C2FHwVvXA3msts7jVk4WNza",
+          "block_height": "214787930"
+        },
+        "currentCodeHash": "7WUFT7JR2mbKhQkPNedLL3ZZ28arqbwAFFubaMQpRpPW",
+        "october": {
+          "txHash": "A1EioHhSvFW8x92CJ85HJQaWy9cqs5qdcXRow4wJsCRm",
+          "height": "219094594",
+          "code_hash": "7WUFT7JR2mbKhQkPNedLL3ZZ28arqbwAFFubaMQpRpPW",
+          "method": "DEPLOY_CONTRACT",
+          "status": true
+        },
+        "reportedVersion": "1.6.0",
+        "reportedRevision": "07e20fc79d711cea39cd9c55fc7f1f5aa0f5a1c2"
+      }
+    ]
+  },
+  "stellar": {
+    "ledger": 66235786,
+    "hash": "9723975a7c5bb702936832489246af0b260626903461fb76674292bb9d97dfa0",
+    "closedUTC": "2026-12-28T15:06:57.000Z",
+    "deJAAA": {
+      "decimals": 18,
+      "name": "deJAAA",
+      "symbol": "deJAAA",
+      "contract": "CC64WBDGS6QQP22QTTIACYIXT3WF7BBQEYOQPLTP7GTKYY7PZ74QYGSL",
+      "supplyRaw": "17909652914833023142825366",
+      "wasmSHA256": "d07941bef95ad91e9e5f64fa1ecfad57ca7aacf1cc3cd0e54f1dfa0859b0f6fb"
+    },
+    "hotTreasury": "CCLWL5NYSV2WJQ3VBU44AMDHEVKEPA45N2QP2LL62O3JVKPGWWAQUVAG",
+    "treasuryDeJAAAraw": "4009206618131046167289518",
+    "hotWasmSHA256": "cc74acb56fd01ef560b5d443cd58fe11d5acbece0e4001612ebb31020fc92f97",
+    "tokenInterface": {
+      "instanceLedger": 66236022,
+      "hash": "c253494b4c4ae9b496284ec5d850141cff17b72c8bc6e2666540f6aeab3ba4a8",
+      "utc": "2026-12-28T15:26:37.000Z",
+      "codeLedger": 66236023,
+      "contract": "CC64WBDGS6QQP22QTTIACYIXT3WF7BBQEYOQPLTP7GTKYY7PZ74QYGSL",
+      "wasmSHA256": "d07941bef95ad91e9e5f64fa1ecfad57ca7aacf1cc3cd0e54f1dfa0859b0f6fb",
+      "functions": [
+        "burn",
+        "name",
+        "pause",
+        "paused",
+        "symbol",
+        "approve",
+        "balance",
+        "blocked",
+        "unpause",
+        "upgrade",
+        "decimals",
+        "has_role",
+        "transfer",
+        "allowance",
+        "burn_from",
+        "get_admin",
+        "mint_from",
+        "block_user",
+        "grant_role",
+        "revoke_role",
+        "total_supply",
+        "unblock_user",
+        "renounce_role",
+        "transfer_from",
+        "__constructor",
+        "get_role_admin",
+        "renounce_admin",
+        "set_role_admin",
+        "get_role_member",
+        "transfer_admin_role",
+        "accept_admin_transfer",
+        "get_role_member_count"
+      ]
+    }
+  },
+  "centrifuge": {
+    "metadataQuery": "query GetRWA { pools(filter:{id:{equalTo:\"281474976710659\"}},first:1){nodes{id name metadata tokens(first:3){nodes{id symbol decimals tokenPrice}}}} }",
+    "vaultsQuery": "query GetVaultsByToken { vaults(filter: { tokenId: { equalTo: \"0x00010000000000030000000000000001\" } } first: 100 ) { totalCount nodes { id centrifugeId poolId tokenId assetAddress kind status blockchain { centrifugeId name } } } stellar: vaults(filter: { centrifugeId: { equalTo: \"8\" } } first: 10 ) { totalCount nodes { id tokenId } } }",
+    "pool": {
+      "id": "281474976710659",
+      "name": "JAAA deRWA",
+      "metadata": "ipfs://bafkreibaigdkggcqvg67kcgjfmnjnvsaczi5a2csmar356anotdi46leyi",
+      "tokens": {
+        "nodes": [
+          {
+            "id": "0x00010000000000030000000000000001",
+            "symbol": "deJAAA",
+            "decimals": 18,
+            "tokenPrice": "1060708612704340000"
+          }
+        ]
+      }
+    },
+    "underlyingJAAA": {
+      "pool": "281474976710663",
+      "stellar": "CDV6U7OEVY6KUEJ4WNS63AYB6RFU3BAE7AZJOQ7LPH447C6NWUXEZZSO"
+    },
+    "api": {
+      "vaultRows": 12,
+      "linked": [
+        {
+          "network": "ethereum",
+          "id": "0x4865bc9701fbd1207a7b50e2af442c7daf154c9c",
+          "kind": "ASYNC",
+          "assetAddress": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+        },
+        {
+          "network": "avalanche",
+          "id": "0x498b6394b778a75ed9b0148e379778070b4621d2",
+          "kind": "ASYNC",
+          "assetAddress": "0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e"
+        },
+        {
+          "network": "ethereum",
+          "id": "0x559907981ed375b2d7eea6108273d181216a10cc",
+          "kind": "ASYNC",
+          "assetAddress": "0x5a0f93d040de44e78f251b03c43be9cf317dcf64"
+        },
+        {
+          "network": "xlayer",
+          "id": "0x93b4948c104abf8875210cac7eea86d7ab3492aa",
+          "kind": "SYNC_DEPOSIT_ASYNC_REDEEM",
+          "assetAddress": "0xb6ceceab302e2e4948951ee7843fc24e92933061"
+        },
+        {
+          "network": "arbitrum",
+          "id": "0xe897e7f16e8f4ed568a62955b17744bcb3207d6e",
+          "kind": "ASYNC",
+          "assetAddress": "0xaf88d065e77c8cc2239327c5edb3a432268e5831"
+        },
+        {
+          "network": "base",
+          "id": "0xeb5e9b9db4b1b6800ea00929b5966ccf70bad603",
+          "kind": "SYNC_DEPOSIT_ASYNC_REDEEM",
+          "assetAddress": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+        },
+        {
+          "network": "monad",
+          "id": "0xf1be2a90378d50c9fd57c4159cc5a657a5a8c8b4",
+          "kind": "ASYNC",
+          "assetAddress": "0x754704bc059f8c67012fed69bc8a327a5aafb603"
+        }
+      ],
+      "allVaultsWithCentrifugeId8": 0
+    },
+    "cidSHA256Verified": true,
+    "metadataCID": "bafkreibaigdkggcqvg67kcgjfmnjnvsaczi5a2csmar356anotdi46leyi",
+    "ethereum": {
+      "height": 26729573,
+      "hash": "0x9c4e7c8b59fd6dd7d3e061dab0888735dd60c3f1681de975cbcd8209000a8b83",
+      "utc": "2026-12-28T14:59:35+00:00",
+      "escrow": "0x665ec2ceb9996e7e130a095ca36956aab8a71703",
+      "token": "0xaaa0008c8cf3a7dca931adaf04336a5d808c82cc",
+      "escrowCodePresent": false,
+      "decimals": 18,
+      "escrowRaw": "17909652914980684831265036",
+      "metadataLabel": "deJAAA Stellar Escrow"
+    },
+    "navSnapshotQuery": "query GetPrices { tokenSnapshots(filter:{id:{equalTo:\"0x00010000000000030000000000000001\"},timestamp:{lessThanOrEqualTo:\"2026-12-28T11:57:22Z\"}},orderBy:TIMESTAMP_DESC,first:9){nodes{id timestamp tokenPrice trigger}} }",
+    "lastPriceUpdate": {
+      "id": "0x00010000000000030000000000000001",
+      "timestamp": "2026-12-24T10:17:47.000000+00:00",
+      "tokenPrice": "1060708612704340000",
+      "trigger": "shareClassManager:UpdatePricePoolPerShare"
+    },
+    "priceScale": 18
+  }
+}

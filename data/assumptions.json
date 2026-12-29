@@ -1,0 +1,25 @@
+{
+  "usdPerUSDC": "1",
+  "blend": {
+    "grossSpreadBp": 50,
+    "simpleApr": "0.12",
+    "days": 3,
+    "fixedUSDC": "1",
+    "adverseMoveBp": 50
+  },
+  "templar": {
+    "discountsBp": [
+      50,
+      200,
+      300
+    ],
+    "bridgeBp": 1,
+    "otherExpenseBp": 10,
+    "fixedUSDC": "100",
+    "simpleApr": "0.12",
+    "baseDays": 1,
+    "stressDays": 7,
+    "stressProceedsLossBp": 50,
+    "reducedLiquidityFraction": "0.5"
+  }
+}

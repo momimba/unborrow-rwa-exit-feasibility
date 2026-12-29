@@ -1,0 +1,2530 @@
+{
+  "network": "Stellar Mainnet",
+  "snapshot": {
+    "ledger": 66233502,
+    "hash": "0925023baaf7b1814112e9994e8a11f2c0589d2603943d38eedd3b4efe4279ef",
+    "closedUTC": "2026-12-28T11:56:35Z",
+    "protocol": 30
+  },
+  "crossCheck": {
+    "ledger": 66233510,
+    "hash": "e828398b08961fc49fdf453b659a75f8a7a5a0011d175616b02c7de194f937ed",
+    "closedUTC": "2026-12-28T11:57:15Z"
+  },
+  "batchKeys": [
+    95,
+    95,
+    95,
+    95,
+    76
+  ],
+  "returnedKeys": 416,
+  "missingKeys": "39 liquidation auction keys and 1 reserve list for a setup pool",
+  "statuses": [
+    "Admin Active",
+    "Active",
+    "Admin On Ice",
+    "On Ice",
+    "Admin Frozen",
+    "Frozen",
+    "Setup"
+  ],
+  "factories": [
+    {
+      "version": "v1",
+      "factory": "CCZD6ESMOGMPWH2KRO4O7RGTAPGTUPFWFQBELQSS7ZUK63V3TZWETGAG",
+      "backstop": "CAO3AGAMZVRMHITL36EJ2VZQWKYRPWMQAPDQD5YEOF3GIF7T44U4JAL3",
+      "poolWasm": "baf978f10efdbcd85747868bef8832845ea6809f7643b67a4ac0cd669327fc2c"
+    },
+    {
+      "version": "v2",
+      "factory": "CDSYOAVXFY7SM5S64IZPPPYB4GVGGLMQVFREPSQQEZVIWXX5R23G4QSU",
+      "backstop": "CAQQR5SWBXKIGZKPBZDH3KM5GQ5GUTPKB7JAFCINLZBC5WXPJKRG3IM7",
+      "poolWasm": "a41fc53d6753b6c04eb15b021c55052366a4c8e0e21bc72700f461264ec1350e"
+    },
+    {
+      "version": "v2.1",
+      "factory": "CACUXRNBUFV7BFPKUDLVJFQI6H7EHHNSJPOFJSCWJCYUUYMORM6C63AL",
+      "backstop": "CCS4AZ5ORM6VLLPJTJUFRNXWBMHOO3L5WHHRPL2ZMILE35ZDMQFHOQMJ",
+      "poolWasm": "a41fc53d6753b6c04eb15b021c55052366a4c8e0e21bc72700f461264ec1350e"
+    }
+  ],
+  "pools": [
+    {
+      "version": "v2",
+      "name": "Fixed",
+      "id": "CAJJZSGMMM3PD7N33TAPHGBUGTB43OC73HVIK2L2G6BNGGGYOSSYBXBD",
+      "status": 3,
+      "instanceLiveUntil": 66760679,
+      "deploymentLedger": 56615475,
+      "deploymentTx": "19a15aeaeef519abc944b892fe3fc793ab6f4f1b6d9c8ec7bc85bc5f84b6d9fc",
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "XLM",
+          "token": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+          "decimals": 7,
+          "cFactor": 7500000,
+          "lFactor": 7500000,
+          "enabled": true,
+          "bShares": "6013482065267",
+          "dShares": "206446902115"
+        },
+        {
+          "index": 1,
+          "symbol": "USDC",
+          "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "decimals": 7,
+          "cFactor": 9500000,
+          "lFactor": 9500000,
+          "enabled": true,
+          "bShares": "65969110683539",
+          "dShares": "160825456199"
+        },
+        {
+          "index": 2,
+          "symbol": "EURC",
+          "token": "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV",
+          "decimals": 7,
+          "cFactor": 9500000,
+          "lFactor": 9500000,
+          "enabled": true,
+          "bShares": "586333116865",
+          "dShares": "255464615426"
+        }
+      ]
+    },
+    {
+      "version": "v2",
+      "name": "YieldBlox",
+      "id": "CCCCIQSDILITHMM7PBSLVDT5MISSY7R26MNZXCX4H7J5JQ5FPIYOGYFS",
+      "status": 3,
+      "instanceLiveUntil": 66694862,
+      "deploymentLedger": 56658268,
+      "deploymentTx": "2b95c01571f40e75036473fb4b6f02e3ca31c4c34f63bf0d55c0797b9bcbc4f7",
+      "backstopTake1e7": 0,
+      "oracleInstanceLiveUntil": 66358101,
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "XLM",
+          "token": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+          "decimals": 7,
+          "cFactor": 7500000,
+          "lFactor": 7500000,
+          "enabled": true,
+          "bShares": "10818749971193",
+          "dShares": "1468415889",
+          "stored": {
+            "b_rate": "475626415770",
+            "backstop_credit": "23760943",
+            "d_rate": "1004945570087",
+            "ir_mod": "1000000",
+            "last_time": "1796995288"
+          },
+          "interestInputs": {
+            "r_base": 100000,
+            "r_one": 400000,
+            "r_two": 3000000,
+            "r_three": 50000000,
+            "util": 5000000,
+            "max_util": 7000000
+          },
+          "rateCheck": {
+            "bRate": "475626422115",
+            "dRate": "1004992320755"
+          }
+        },
+        {
+          "index": 1,
+          "symbol": "USDC",
+          "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "decimals": 7,
+          "cFactor": 9500000,
+          "lFactor": 9500000,
+          "enabled": true,
+          "bShares": "502530112236",
+          "dShares": "271159247472",
+          "stored": {
+            "b_rate": "993098676673",
+            "backstop_credit": "498413186",
+            "d_rate": "1233973927118",
+            "ir_mod": "6146224",
+            "last_time": "1798087330"
+          },
+          "interestInputs": {
+            "r_base": 300000,
+            "r_one": 400000,
+            "r_two": 1200000,
+            "r_three": 50000000,
+            "util": 8000000,
+            "max_util": 9500000
+          },
+          "rateCheck": {
+            "bRate": "993405053163",
+            "dRate": "1234541724141"
+          }
+        },
+        {
+          "index": 2,
+          "symbol": "EURC",
+          "token": "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV",
+          "decimals": 7,
+          "cFactor": 0,
+          "lFactor": 9000000,
+          "enabled": true,
+          "bShares": "8263853735",
+          "dShares": "5304784765",
+          "stored": {
+            "b_rate": "1063465930081",
+            "backstop_credit": "2897539",
+            "d_rate": "1161413080620",
+            "ir_mod": "4163149",
+            "last_time": "1797284551"
+          },
+          "interestInputs": {
+            "r_base": 300000,
+            "r_one": 400000,
+            "r_two": 1200000,
+            "r_three": 50000000,
+            "util": 7500000,
+            "max_util": 9000000
+          },
+          "rateCheck": {
+            "bRate": "1064244882475",
+            "dRate": "1162626541526"
+          }
+        },
+        {
+          "index": 3,
+          "symbol": "AQUA",
+          "token": "CAUIKL3IYGMERDRUN6YSCLWVAKIFG5Q4YJHUKM4S4NJZQIA3BAS6OJPK",
+          "decimals": 7,
+          "cFactor": 0,
+          "lFactor": 5000000,
+          "enabled": true,
+          "bShares": "14896037748605",
+          "dShares": "112281968416",
+          "stored": {
+            "b_rate": "1011468233205",
+            "backstop_credit": "12554435908",
+            "d_rate": "1033282063963",
+            "ir_mod": "1000000",
+            "last_time": "1795865361"
+          },
+          "interestInputs": {
+            "r_base": 100000,
+            "r_one": 400000,
+            "r_two": 3000000,
+            "r_three": 50000000,
+            "util": 4000000,
+            "max_util": 7000000
+          },
+          "rateCheck": {
+            "bRate": "1011468923152",
+            "dRate": "1033373596817"
+          }
+        },
+        {
+          "index": 4,
+          "symbol": "USDGLO",
+          "token": "CB226ZOEYXTBPD3QEGABTJYSKZVBP2PASEISLG3SBMTN5CE4QZUVZ3CE",
+          "decimals": 7,
+          "cFactor": 0,
+          "lFactor": 9000000,
+          "enabled": true,
+          "bShares": "5518073046",
+          "dShares": "71828",
+          "stored": {
+            "b_rate": "1214129579166",
+            "backstop_credit": "1158244939",
+            "d_rate": "1314359262625",
+            "ir_mod": "1000000",
+            "last_time": "1793416889"
+          },
+          "interestInputs": {
+            "r_base": 300000,
+            "r_one": 400000,
+            "r_two": 1200000,
+            "r_three": 50000000,
+            "util": 7500000,
+            "max_util": 9000000
+          },
+          "rateCheck": {
+            "bRate": "1214129587475",
+            "dRate": "1314989719212"
+          }
+        },
+        {
+          "index": 5,
+          "symbol": "USTRY",
+          "token": "CBLV4ATSIWU67CFSQU2NVRKINQIKUZ2ODSZBUJTJ43VJVRSBTZYOPNUR",
+          "decimals": 7,
+          "cFactor": 0,
+          "lFactor": 9000000,
+          "enabled": true,
+          "bShares": "357398709",
+          "dShares": "2618483",
+          "stored": {
+            "b_rate": "1026305251706",
+            "backstop_credit": "53682837",
+            "d_rate": "1058105850384",
+            "ir_mod": "1000000",
+            "last_time": "1794631237"
+          },
+          "interestInputs": {
+            "r_base": 100000,
+            "r_one": 200000,
+            "r_two": 1000000,
+            "r_three": 50000000,
+            "util": 5000000,
+            "max_util": 8000000
+          },
+          "rateCheck": {
+            "bRate": "1026306217015",
+            "dRate": "1058238171966"
+          }
+        },
+        {
+          "index": 6,
+          "symbol": "CETES",
+          "token": "CAL6ER2TI6CTRAY6BFXWNWA7WTYXUXTQCHUBCIBU5O6KM3HJFG6Z6VXV",
+          "decimals": 7,
+          "cFactor": 0,
+          "lFactor": 8000000,
+          "enabled": true,
+          "bShares": "266213793012",
+          "dShares": "3650561634",
+          "stored": {
+            "b_rate": "1163153771113",
+            "backstop_credit": "5729573",
+            "d_rate": "1360423247910",
+            "ir_mod": "1000000",
+            "last_time": "1794631257"
+          },
+          "interestInputs": {
+            "r_base": 100000,
+            "r_one": 300000,
+            "r_two": 1200000,
+            "r_three": 50000000,
+            "util": 5000000,
+            "max_util": 8000000
+          },
+          "rateCheck": {
+            "bRate": "1163156253493",
+            "dRate": "1360604273120"
+          }
+        },
+        {
+          "index": 7,
+          "symbol": "PYUSD",
+          "token": "CCCRWH6Q3FNP3I2I57BDLM5AFAT7O6OF6GKQOC6SSJNDAVRZ57SPHGU2",
+          "decimals": 7,
+          "cFactor": 9000000,
+          "lFactor": 9000000,
+          "enabled": true,
+          "bShares": "11552396305",
+          "dShares": "8334726554",
+          "stored": {
+            "b_rate": "1215746794608",
+            "backstop_credit": "28650070",
+            "d_rate": "1244827984673",
+            "ir_mod": "19167486",
+            "last_time": "1798087595"
+          },
+          "interestInputs": {
+            "r_base": 300000,
+            "r_one": 400000,
+            "r_two": 1200000,
+            "r_three": 50000000,
+            "util": 7500000,
+            "max_util": 9000000
+          },
+          "rateCheck": {
+            "bRate": "1217153756914",
+            "dRate": "1246778113094"
+          }
+        }
+      ],
+      "positions": [
+        {
+          "collateral": {
+            "0": "17155174895"
+          },
+          "supply": {},
+          "liabilities": {
+            "2": "1295786",
+            "4": "71828",
+            "5": "2618483"
+          }
+        },
+        {
+          "collateral": {
+            "1": "2425681596",
+            "5": "246470710"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "2": "1774349957",
+            "5": "57386069",
+            "6": "8953085974"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "2": "230478203",
+            "3": "168881286199",
+            "5": "45117873",
+            "6": "1146136490"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "2": "10889086",
+            "4": "2305763",
+            "5": "8360311"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "0": "217564619",
+            "1": "89925617",
+            "2": "51269228",
+            "5": "61738",
+            "6": "117825367"
+          },
+          "supply": {},
+          "liabilities": {
+            "2": "53275928"
+          }
+        },
+        {
+          "collateral": {},
+          "supply": {
+            "5": "1987"
+          },
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "3": "969",
+            "5": "21"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "4": "5377928742",
+            "6": "76015362211",
+            "7": "5540"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "6": "73906091556"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "6": "70835047168"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "6": "13984825939"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "6": "9247249220"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "0": "9996541",
+            "6": "5974959925"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "1": "1264352831",
+            "6": "3756310112"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "6": "1766243072"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "6": "341309863"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "1": "364822422",
+            "3": "804965750",
+            "6": "119813220"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "3": "38783348570",
+            "6": "43735683"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "0": "1",
+            "3": "1041770770",
+            "6": "4830420"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {},
+          "supply": {
+            "6": "932618"
+          },
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "0": "13",
+            "2": "1416",
+            "6": "34107"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "0": "2",
+            "6": "45"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "1": "1006949428",
+            "2": "940789991",
+            "6": "20",
+            "7": "11006924448"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "0": "26736631",
+            "2": "390751",
+            "3": "1170641111",
+            "6": "2"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "0": "8522799704033"
+          },
+          "supply": {},
+          "liabilities": {
+            "1": "137848484551"
+          }
+        },
+        {
+          "collateral": {
+            "0": "1272792951119",
+            "1": "152542101784",
+            "3": "9",
+            "7": "26"
+          },
+          "supply": {},
+          "liabilities": {
+            "1": "124416816694"
+          }
+        },
+        {
+          "collateral": {
+            "1": "11842539687",
+            "7": "346241925"
+          },
+          "supply": {},
+          "liabilities": {
+            "7": "8334726554"
+          }
+        },
+        {
+          "collateral": {
+            "0": "437423568066"
+          },
+          "supply": {},
+          "liabilities": {
+            "1": "5562628368"
+          }
+        },
+        {
+          "collateral": {
+            "1": "8903318472",
+            "7": "159859182"
+          },
+          "supply": {},
+          "liabilities": {
+            "2": "4801528650"
+          }
+        },
+        {
+          "collateral": {
+            "0": "120163642351",
+            "1": "416647411",
+            "3": "579154"
+          },
+          "supply": {},
+          "liabilities": {
+            "1": "1877642680"
+          }
+        },
+        {
+          "collateral": {
+            "1": "972452930"
+          },
+          "supply": {},
+          "liabilities": {
+            "1": "634960572"
+          }
+        },
+        {
+          "collateral": {
+            "0": "22061272479"
+          },
+          "supply": {},
+          "liabilities": {
+            "1": "21405387",
+            "2": "448684401"
+          }
+        },
+        {
+          "collateral": {
+            "0": "25240847512",
+            "3": "11"
+          },
+          "supply": {},
+          "liabilities": {
+            "1": "436085705"
+          }
+        },
+        {
+          "collateral": {
+            "1": "513133580"
+          },
+          "supply": {},
+          "liabilities": {
+            "6": "3650561634"
+          }
+        },
+        {
+          "collateral": {
+            "0": "8946624978"
+          },
+          "supply": {},
+          "liabilities": {
+            "1": "225249152"
+          }
+        },
+        {
+          "collateral": {
+            "1": "190521577"
+          },
+          "supply": {},
+          "liabilities": {
+            "1": "134920552"
+          }
+        },
+        {
+          "collateral": {
+            "0": "5643803794",
+            "1": "95070260"
+          },
+          "supply": {},
+          "liabilities": {
+            "0": "962920236"
+          }
+        },
+        {
+          "collateral": {
+            "1": "115001591",
+            "2": "388125246"
+          },
+          "supply": {},
+          "liabilities": {
+            "0": "229605011"
+          }
+        },
+        {
+          "collateral": {
+            "1": "1223662557"
+          },
+          "supply": {},
+          "liabilities": {
+            "3": "112279966698"
+          }
+        },
+        {
+          "collateral": {
+            "0": "10992435818"
+          },
+          "supply": {},
+          "liabilities": {
+            "0": "175164171"
+          }
+        },
+        {
+          "collateral": {
+            "1": "53756091"
+          },
+          "supply": {},
+          "liabilities": {
+            "0": "76003318"
+          }
+        },
+        {
+          "collateral": {
+            "1": "18101807"
+          },
+          "supply": {},
+          "liabilities": {
+            "0": "24723153"
+          }
+        },
+        {
+          "collateral": {
+            "0": "263306109"
+          },
+          "supply": {},
+          "liabilities": {
+            "1": "1053786",
+            "3": "2001718"
+          }
+        },
+        {
+          "collateral": {
+            "1": "59408315"
+          },
+          "supply": {},
+          "liabilities": {
+            "1": "10"
+          }
+        },
+        {
+          "collateral": {
+            "1": "59408495"
+          },
+          "supply": {},
+          "liabilities": {
+            "1": "8"
+          }
+        },
+        {
+          "collateral": {
+            "1": "59407874"
+          },
+          "supply": {},
+          "liabilities": {
+            "1": "7"
+          }
+        }
+      ],
+      "debtEntriesWithZeroTTL": 17
+    },
+    {
+      "version": "v1",
+      "name": "Fixed XLM-USDC",
+      "id": "CDVQVKOY2YSXS2IC7KN6MNASSHPAO7UN2UR2ON4OI2SKMFJNVAMDX6DP",
+      "status": 3,
+      "instanceLiveUntil": 66719867,
+      "deploymentLedger": 51499915,
+      "deploymentTx": "951cea4049cad28cb5a7194c6752b946d2b6362335f96a1d919b69da6f25cd9f",
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "XLM",
+          "token": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+          "decimals": 7,
+          "cFactor": 7500000,
+          "lFactor": 7500000,
+          "bShares": "2212028636201",
+          "dShares": "2532090298"
+        },
+        {
+          "index": 1,
+          "symbol": "USDC",
+          "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "decimals": 7,
+          "cFactor": 9500000,
+          "lFactor": 9500000,
+          "bShares": "116589486818",
+          "dShares": "75942689755"
+        }
+      ]
+    },
+    {
+      "version": "v1",
+      "name": "YieldBlox",
+      "id": "CBP7NO6F7FRDHSOFQBT2L2UWYIZ2PU76JKVRYAQTG3KZSQLYAOKIF2WB",
+      "status": 5,
+      "instanceLiveUntil": 67655522,
+      "deploymentLedger": 51976361,
+      "deploymentTx": "619fbed6ca55666bb22f3d27134896d2967ab0c8201674b3a94b4bf841618aa4",
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "XLM",
+          "token": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+          "decimals": 7,
+          "cFactor": 7500000,
+          "lFactor": 7500000,
+          "bShares": "3120894970",
+          "dShares": "50549017"
+        },
+        {
+          "index": 1,
+          "symbol": "USDC",
+          "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "decimals": 7,
+          "cFactor": 9500000,
+          "lFactor": 9500000,
+          "bShares": "4118224578",
+          "dShares": "476934816"
+        },
+        {
+          "index": 2,
+          "symbol": "EURC",
+          "token": "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV",
+          "decimals": 7,
+          "cFactor": 9000000,
+          "lFactor": 9000000,
+          "bShares": "407977210",
+          "dShares": "2588589"
+        },
+        {
+          "index": 3,
+          "symbol": "AQUA",
+          "token": "CAUIKL3IYGMERDRUN6YSCLWVAKIFG5Q4YJHUKM4S4NJZQIA3BAS6OJPK",
+          "decimals": 7,
+          "cFactor": 0,
+          "lFactor": 5000000,
+          "bShares": "5824749055443",
+          "dShares": "7418844920"
+        }
+      ]
+    },
+    {
+      "version": "v2.1",
+      "name": "Fixed v2.1",
+      "id": "CBAKAZUEJBAFA2DCGBRS2WKJT3FNIMJBHTFL76AY7XMAVEINQNNIQWAO",
+      "status": 0,
+      "instanceLiveUntil": 66772491,
+      "deploymentLedger": 64698892,
+      "deploymentTx": "3f0b10e6b8e3c1557d7701eaa58ea7841141c80aee3c1b387c06ff28c35e6afa",
+      "backstopTake1e7": 2000000,
+      "oracleInstanceLiveUntil": 66761063,
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "XLM",
+          "token": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+          "decimals": 7,
+          "cFactor": 7500000,
+          "lFactor": 7500000,
+          "enabled": true,
+          "bShares": "7000594733153517",
+          "dShares": "6821178817943",
+          "stored": {
+            "b_rate": "1000110298151",
+            "backstop_credit": "670319",
+            "d_rate": "1000578171755",
+            "ir_mod": "1000000",
+            "last_time": "1798458820"
+          },
+          "interestInputs": {
+            "r_base": 100000,
+            "r_one": 300000,
+            "r_two": 3000000,
+            "r_three": 50000000,
+            "util": 4000000,
+            "max_util": 7000000
+          },
+          "rateCheck": {
+            "bRate": "1000110298155",
+            "dRate": "1000578177350"
+          },
+          "cash": {
+            "units": "699454176.6868401",
+            "authorized": true,
+            "clawback": false
+          }
+        },
+        {
+          "index": 1,
+          "symbol": "USDC",
+          "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "decimals": 7,
+          "cFactor": 9500000,
+          "lFactor": 9500000,
+          "enabled": true,
+          "bShares": "272611422030979",
+          "dShares": "232697708914406",
+          "stored": {
+            "b_rate": "1016636241034",
+            "backstop_credit": "1879270807",
+            "d_rate": "1022814091531",
+            "ir_mod": "6740864",
+            "last_time": "1798458990"
+          },
+          "interestInputs": {
+            "r_base": 300000,
+            "r_one": 400000,
+            "r_two": 1200000,
+            "r_three": 50000000,
+            "util": 8000000,
+            "max_util": 9000000
+          },
+          "rateCheck": {
+            "bRate": "1016636249769",
+            "dRate": "1022814104324"
+          },
+          "cash": {
+            "units": "3914203.7205920",
+            "authorized": true,
+            "clawback": false
+          }
+        },
+        {
+          "index": 2,
+          "symbol": "EURC",
+          "token": "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV",
+          "decimals": 7,
+          "cFactor": 9500000,
+          "lFactor": 9500000,
+          "enabled": true,
+          "bShares": "483217703220",
+          "dShares": "394574690414",
+          "stored": {
+            "b_rate": "1003796839626",
+            "backstop_credit": "438795",
+            "d_rate": "1006277242285",
+            "ir_mod": "4758275",
+            "last_time": "1798446923"
+          },
+          "interestInputs": {
+            "r_base": 300000,
+            "r_one": 400000,
+            "r_two": 1200000,
+            "r_three": 50000000,
+            "util": 8000000,
+            "max_util": 9000000
+          },
+          "rateCheck": {
+            "bRate": "1003807000192",
+            "dRate": "1006292796266"
+          },
+          "cash": {
+            "units": "8800.1312298",
+            "authorized": true,
+            "clawback": false
+          }
+        }
+      ]
+    },
+    {
+      "version": "v1",
+      "name": "FxDAO",
+      "id": "CDE65QK2ROZ32V2LVLBOKYPX47TYMYO37Z6ASQTBRTBNK53C7C6QF4Y7",
+      "status": 3,
+      "instanceLiveUntil": 0,
+      "deploymentLedger": 54421685,
+      "deploymentTx": "093712488191b88a785deb279ecebd089125218e491e03874fba880cf64b891d",
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "XLM",
+          "token": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+          "decimals": 7,
+          "cFactor": 8000000,
+          "lFactor": 8500000,
+          "bShares": "19047141751",
+          "dShares": "0"
+        },
+        {
+          "index": 1,
+          "symbol": "USDx",
+          "token": "CDIKURWHYS4FFTR5KOQK6MBFZA2K3E26WGBQI6PXBYWZ4XIOPJHDFJKP",
+          "decimals": 7,
+          "cFactor": 8000000,
+          "lFactor": 8500000,
+          "bShares": "1538212790",
+          "dShares": "84889"
+        },
+        {
+          "index": 2,
+          "symbol": "EURx",
+          "token": "CBN3NCJSMOQTC6SPEYK3A44NU4VS3IPKTARJLI3Y77OH27EWBY36TP7U",
+          "decimals": 7,
+          "cFactor": 8000000,
+          "lFactor": 8500000,
+          "bShares": "2127079",
+          "dShares": "0"
+        },
+        {
+          "index": 3,
+          "symbol": "GBPx",
+          "token": "CBCO65UOWXY2GR66GOCMCN6IU3Y45TXCPBY3FLUNL4AOUMOCKVIVV6JC",
+          "decimals": 7,
+          "cFactor": 8000000,
+          "lFactor": 8500000,
+          "bShares": "54144184",
+          "dShares": "9801408"
+        }
+      ]
+    },
+    {
+      "version": "v2",
+      "name": "Forex",
+      "id": "CBYOBT7ZCCLQCBUYYIABZLSEGDPEUWXCUXQTZYOG3YBDR7U357D5ZIRF",
+      "status": 5,
+      "instanceLiveUntil": 0,
+      "deploymentLedger": 57992199,
+      "deploymentTx": "59d86fbd2da615b7fe43fa5878932706641ab1e60edc3d3331fe85ac6b00fa59",
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "XLM",
+          "token": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+          "decimals": 7,
+          "cFactor": 1,
+          "lFactor": 9500000,
+          "enabled": true,
+          "bShares": "27246006347",
+          "dShares": "0"
+        },
+        {
+          "index": 1,
+          "symbol": "USDx",
+          "token": "CDIKURWHYS4FFTR5KOQK6MBFZA2K3E26WGBQI6PXBYWZ4XIOPJHDFJKP",
+          "decimals": 7,
+          "cFactor": 1,
+          "lFactor": 9500000,
+          "enabled": true,
+          "bShares": "52362783699",
+          "dShares": "3499953300"
+        },
+        {
+          "index": 2,
+          "symbol": "EURx",
+          "token": "CBN3NCJSMOQTC6SPEYK3A44NU4VS3IPKTARJLI3Y77OH27EWBY36TP7U",
+          "decimals": 7,
+          "cFactor": 1,
+          "lFactor": 9500000,
+          "enabled": true,
+          "bShares": "313810229",
+          "dShares": "23444"
+        },
+        {
+          "index": 3,
+          "symbol": "GBPx",
+          "token": "CBCO65UOWXY2GR66GOCMCN6IU3Y45TXCPBY3FLUNL4AOUMOCKVIVV6JC",
+          "decimals": 7,
+          "cFactor": 1,
+          "lFactor": 9500000,
+          "enabled": true,
+          "bShares": "416729128",
+          "dShares": "5961598"
+        }
+      ]
+    },
+    {
+      "version": "v1",
+      "name": "ReflectorFusion",
+      "id": "CAQF5KNOFIGRI24NQRRGUPD46Q45MGMXZMRTQFXS25Y4NZVNPT34GM6S",
+      "status": 4,
+      "instanceLiveUntil": 0,
+      "deploymentLedger": 55172542,
+      "deploymentTx": "d778df0d1763be8b02c78c7b519d250bcc29c7ee6163519a574fd59cff2636da",
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "XRF",
+          "token": "CBLLEW7HD2RWATVSMLAGWM4G3WCHSHDJ25ALP4DI6LULV5TU35N2CIZA",
+          "decimals": 7,
+          "cFactor": 0,
+          "lFactor": 7500000,
+          "bShares": "3581323011",
+          "dShares": "1643799"
+        },
+        {
+          "index": 1,
+          "symbol": "USDC",
+          "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "decimals": 7,
+          "cFactor": 9500000,
+          "lFactor": 9500000,
+          "bShares": "11036055576",
+          "dShares": "1748019823"
+        },
+        {
+          "index": 2,
+          "symbol": "XLM",
+          "token": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+          "decimals": 7,
+          "cFactor": 7500000,
+          "lFactor": 7500000,
+          "bShares": "1283785164",
+          "dShares": "0"
+        }
+      ]
+    },
+    {
+      "version": "v2",
+      "name": "Orbit",
+      "id": "CAE7QVOMBLZ53CDRGK3UNRRHG5EZ5NQA7HHTFASEMYBWHG6MDFZTYHXC",
+      "status": 4,
+      "instanceLiveUntil": 0,
+      "deploymentLedger": 56875363,
+      "deploymentTx": "c0a99737e96064f85dcc34b36b4da14ec8a772b1a524c5bad6d5f7411b1cedbe",
+      "backstopTake1e7": 0,
+      "oracleInstanceLiveUntil": 67644247,
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "XLM",
+          "token": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+          "decimals": 7,
+          "cFactor": 7500000,
+          "lFactor": 0,
+          "enabled": true,
+          "bShares": "2313144997",
+          "dShares": "0",
+          "stored": {
+            "b_rate": "1000000000000",
+            "backstop_credit": "0",
+            "d_rate": "1000000000000",
+            "ir_mod": "10000000",
+            "last_time": "1795144174"
+          },
+          "interestInputs": {
+            "r_base": 1000,
+            "r_one": 0,
+            "r_two": 0,
+            "r_three": 0,
+            "util": 0,
+            "max_util": 10000000
+          },
+          "rateCheck": {
+            "bRate": "1000000000000",
+            "dRate": "1000000000000"
+          }
+        },
+        {
+          "index": 1,
+          "symbol": "USTRY",
+          "token": "CBLV4ATSIWU67CFSQU2NVRKINQIKUZ2ODSZBUJTJ43VJVRSBTZYOPNUR",
+          "decimals": 7,
+          "cFactor": 9000000,
+          "lFactor": 0,
+          "enabled": true,
+          "bShares": "352388289",
+          "dShares": "0",
+          "stored": {
+            "b_rate": "1000000000000",
+            "backstop_credit": "0",
+            "d_rate": "1000000000000",
+            "ir_mod": "10000000",
+            "last_time": "1782229390"
+          },
+          "interestInputs": {
+            "r_base": 1000,
+            "r_one": 0,
+            "r_two": 0,
+            "r_three": 0,
+            "util": 0,
+            "max_util": 10000000
+          },
+          "rateCheck": {
+            "bRate": "1000000000000",
+            "dRate": "1000000000000"
+          }
+        },
+        {
+          "index": 2,
+          "symbol": "CETES",
+          "token": "CAL6ER2TI6CTRAY6BFXWNWA7WTYXUXTQCHUBCIBU5O6KM3HJFG6Z6VXV",
+          "decimals": 7,
+          "cFactor": 8500000,
+          "lFactor": 0,
+          "enabled": true,
+          "bShares": "6108424579",
+          "dShares": "0",
+          "stored": {
+            "b_rate": "1000000000000",
+            "backstop_credit": "0",
+            "d_rate": "1000000000000",
+            "ir_mod": "10000000",
+            "last_time": "1782229407"
+          },
+          "interestInputs": {
+            "r_base": 1000,
+            "r_one": 0,
+            "r_two": 0,
+            "r_three": 0,
+            "util": 0,
+            "max_util": 10000000
+          },
+          "rateCheck": {
+            "bRate": "1000000000000",
+            "dRate": "1000000000000"
+          }
+        },
+        {
+          "index": 3,
+          "symbol": "oUSD",
+          "token": "CBZPEXQLJCGUYTAQRQ4FGCXUV5O4TZER5WSOMCGNDNIIO4EJ4FU5GQNZ",
+          "decimals": 7,
+          "cFactor": 0,
+          "lFactor": 10000000,
+          "enabled": true,
+          "bShares": "1899914741775",
+          "dShares": "1873940722",
+          "stored": {
+            "b_rate": "1000044845732",
+            "backstop_credit": "4350119",
+            "d_rate": "1007161378161",
+            "ir_mod": "1000000",
+            "last_time": "1795144174"
+          },
+          "interestInputs": {
+            "r_base": 500000,
+            "r_one": 0,
+            "r_two": 2000000,
+            "r_three": 8000000,
+            "util": 8000000,
+            "max_util": 9500000
+          },
+          "rateCheck": {
+            "bRate": "1000045367820",
+            "dRate": "1007690703328"
+          }
+        }
+      ],
+      "positions": [
+        {
+          "collateral": {},
+          "supply": {},
+          "liabilities": {
+            "3": "1803910947"
+          },
+          "protocolRole": "V2 backstop, no posted collateral"
+        },
+        {
+          "collateral": {
+            "2": "2398423577"
+          },
+          "supply": {},
+          "liabilities": {
+            "3": "70027779"
+          }
+        },
+        {
+          "collateral": {
+            "0": "1000000000"
+          },
+          "supply": {},
+          "liabilities": {
+            "3": "1994"
+          }
+        },
+        {
+          "collateral": {
+            "0": "800000000"
+          },
+          "supply": {},
+          "liabilities": {
+            "3": "2"
+          }
+        },
+        {
+          "collateral": {
+            "1": "180000000",
+            "2": "3000000000"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "1": "172387287"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {},
+          "supply": {
+            "1": "1002"
+          },
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "2": "510000000"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "0": "94159786",
+            "2": "200000000"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {},
+          "supply": {
+            "2": "1002"
+          },
+          "liabilities": {}
+        }
+      ],
+      "debtEntriesWithZeroTTL": 3
+    },
+    {
+      "version": "v2",
+      "name": "Etherfuse",
+      "id": "CDMAVJPFXPADND3YRL4BSM3AKZWCTFMX27GLLXCML3PD62HEQS5FPVAI",
+      "status": 4,
+      "instanceLiveUntil": 67198406,
+      "deploymentLedger": 60001490,
+      "deploymentTx": "b1be18110aea68c072600ffe7fb6fea4cf7e0143df07ea53c9b8efebdb097001",
+      "backstopTake1e7": 2000000,
+      "oracleInstanceLiveUntil": 0,
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "XLM",
+          "token": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+          "decimals": 7,
+          "cFactor": 7500000,
+          "lFactor": 7500000,
+          "enabled": true,
+          "bShares": "81297242506",
+          "dShares": "33235568075",
+          "stored": {
+            "b_rate": "1000594026756",
+            "backstop_credit": "20620451",
+            "d_rate": "1002938305777",
+            "ir_mod": "1000000",
+            "last_time": "1793323569"
+          },
+          "interestInputs": {
+            "r_base": 100000,
+            "r_one": 400000,
+            "r_two": 3000000,
+            "r_three": 50000000,
+            "util": 5000000,
+            "max_util": 7000000
+          },
+          "rateCheck": {
+            "bRate": "1000822545832",
+            "dRate": "1003637028990"
+          },
+          "cash": {
+            "units": "4803.2931366",
+            "authorized": true,
+            "clawback": false
+          }
+        },
+        {
+          "index": 1,
+          "symbol": "USDC",
+          "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "decimals": 7,
+          "cFactor": 9500000,
+          "lFactor": 9500000,
+          "enabled": true,
+          "bShares": "53843543490",
+          "dShares": "8025161630",
+          "stored": {
+            "b_rate": "1016849620940",
+            "backstop_credit": "1457806214",
+            "d_rate": "1025969450056",
+            "ir_mod": "1000000",
+            "last_time": "1798000323"
+          },
+          "interestInputs": {
+            "r_base": 300000,
+            "r_one": 400000,
+            "r_two": 1200000,
+            "r_three": 50000000,
+            "util": 8000000,
+            "max_util": 9500000
+          },
+          "rateCheck": {
+            "bRate": "1016856296710",
+            "dRate": "1026025437790"
+          },
+          "cash": {
+            "units": "4797.5022464",
+            "authorized": true,
+            "clawback": false
+          }
+        },
+        {
+          "index": 2,
+          "symbol": "CETES",
+          "token": "CAL6ER2TI6CTRAY6BFXWNWA7WTYXUXTQCHUBCIBU5O6KM3HJFG6Z6VXV",
+          "decimals": 7,
+          "cFactor": 8000000,
+          "lFactor": 8000000,
+          "enabled": true,
+          "bShares": "1066929777106",
+          "dShares": "233890520",
+          "stored": {
+            "b_rate": "1002918504496",
+            "backstop_credit": "60613965",
+            "d_rate": "1005688659644",
+            "ir_mod": "1000000",
+            "last_time": "1796529233"
+          },
+          "interestInputs": {
+            "r_base": 100000,
+            "r_one": 200000,
+            "r_two": 1000000,
+            "r_three": 50000000,
+            "util": 5000000,
+            "max_util": 9000000
+          },
+          "rateCheck": {
+            "bRate": "1002918515298",
+            "dRate": "1005750255485"
+          },
+          "cash": {
+            "units": "106986.9009390",
+            "authorized": true,
+            "clawback": false
+          }
+        },
+        {
+          "index": 3,
+          "symbol": "USTRY",
+          "token": "CBLV4ATSIWU67CFSQU2NVRKINQIKUZ2ODSZBUJTJ43VJVRSBTZYOPNUR",
+          "decimals": 7,
+          "cFactor": 9000000,
+          "lFactor": 9000000,
+          "enabled": true,
+          "bShares": "5041330913",
+          "dShares": "30682257",
+          "stored": {
+            "b_rate": "1004820880170",
+            "backstop_credit": "475483820",
+            "d_rate": "1011102871776",
+            "ir_mod": "1000000",
+            "last_time": "1796529218"
+          },
+          "interestInputs": {
+            "r_base": 100000,
+            "r_one": 200000,
+            "r_two": 1000000,
+            "r_three": 50000000,
+            "util": 5000000,
+            "max_util": 9000000
+          },
+          "rateCheck": {
+            "bRate": "1004821188773",
+            "dRate": "1011166259890"
+          },
+          "cash": {
+            "units": "551.0095491",
+            "authorized": true,
+            "clawback": false
+          }
+        },
+        {
+          "index": 4,
+          "symbol": "TESOURO",
+          "token": "CD6M4R2322BYCY2LNWM74PEBQAQ63SA3DUJLI3L4225U4ZVCLMSCBCIS",
+          "decimals": 7,
+          "cFactor": 8000000,
+          "lFactor": 8000000,
+          "enabled": true,
+          "bShares": "22051527588",
+          "dShares": "0",
+          "stored": {
+            "b_rate": "1005175232180",
+            "backstop_credit": "1963477530",
+            "d_rate": "1012033072631",
+            "ir_mod": "11250883",
+            "last_time": "1796836796"
+          },
+          "interestInputs": {
+            "r_base": 100000,
+            "r_one": 200000,
+            "r_two": 1000000,
+            "r_three": 50000000,
+            "util": 5000000,
+            "max_util": 9000000
+          },
+          "rateCheck": {
+            "bRate": "1005175232180",
+            "dRate": "1012033072631"
+          },
+          "cash": {
+            "units": "2412.9126987",
+            "authorized": true,
+            "clawback": false
+          }
+        }
+      ],
+      "positions": [
+        {
+          "collateral": {
+            "1": "100026155",
+            "2": "7",
+            "3": "190"
+          },
+          "supply": {},
+          "liabilities": {
+            "3": "30682257"
+          }
+        },
+        {
+          "collateral": {
+            "2": "753552609328"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "2": "162884793624"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "2": "144364904565",
+            "3": "4631592069",
+            "4": "20390988904"
+          },
+          "supply": {},
+          "liabilities": {
+            "1": "5091900979"
+          }
+        },
+        {
+          "collateral": {},
+          "supply": {
+            "2": "3765132005"
+          },
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "2": "2187846343",
+            "3": "130433674"
+          },
+          "supply": {},
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "0": "9996232",
+            "2": "99709004"
+          },
+          "supply": {
+            "1": "9870191"
+          },
+          "liabilities": {}
+        },
+        {
+          "collateral": {},
+          "supply": {
+            "1": "497647",
+            "2": "69796748"
+          },
+          "liabilities": {}
+        },
+        {
+          "collateral": {},
+          "supply": {
+            "2": "4985482"
+          },
+          "liabilities": {}
+        },
+        {
+          "collateral": {},
+          "supply": {
+            "3": "279304980"
+          },
+          "liabilities": {}
+        },
+        {
+          "collateral": {},
+          "supply": {
+            "4": "1660538684"
+          },
+          "liabilities": {}
+        },
+        {
+          "collateral": {
+            "0": "70779441691"
+          },
+          "supply": {},
+          "liabilities": {
+            "0": "32636649334"
+          }
+        },
+        {
+          "collateral": {
+            "1": "1762828330"
+          },
+          "supply": {},
+          "liabilities": {
+            "1": "1430713756"
+          }
+        },
+        {
+          "collateral": {
+            "1": "646808525"
+          },
+          "supply": {},
+          "liabilities": {
+            "1": "545854603"
+          }
+        },
+        {
+          "collateral": {
+            "1": "789569661"
+          },
+          "supply": {},
+          "liabilities": {
+            "1": "507644242"
+          }
+        },
+        {
+          "collateral": {
+            "1": "404523217"
+          },
+          "supply": {},
+          "liabilities": {
+            "1": "304038059"
+          }
+        },
+        {
+          "collateral": {
+            "0": "2058296429"
+          },
+          "supply": {},
+          "liabilities": {
+            "1": "86217973"
+          }
+        },
+        {
+          "collateral": {
+            "0": "2299213620"
+          },
+          "supply": {},
+          "liabilities": {
+            "0": "598918741"
+          }
+        },
+        {
+          "collateral": {
+            "0": "1359531714"
+          },
+          "supply": {},
+          "liabilities": {
+            "1": "58792018"
+          }
+        },
+        {
+          "collateral": {
+            "1": "25441978"
+          },
+          "supply": {},
+          "liabilities": {
+            "2": "233890520"
+          }
+        }
+      ],
+      "debtEntriesWithZeroTTL": 11,
+      "eventSummary30d": {
+        "asOf": "2026-12-28T12:09:03.648478164Z",
+        "throughLedger": 66233502,
+        "events": {
+          "withdraw": 8
+        },
+        "lastSetStatus": {
+          "value": "4",
+          "ledger": 64165939,
+          "tx": "ce45974c103982c8f2dd868c99f8409b66bd0ea9b234ff072f6fcc937750612c"
+        }
+      }
+    },
+    {
+      "version": "v1",
+      "name": "ReflectorFusion",
+      "id": "CBQPFUWOMGTGC5X65J52Z2OHFWYWFCA3TMYCVY6G2T2SB326WW45HF2G",
+      "status": 2,
+      "instanceLiveUntil": 0,
+      "deploymentLedger": 55094412,
+      "deploymentTx": "126bcb404af6c6614cdc3493f6923a8af931d49abe54a73cbac45cfa902e8ed6",
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "XRF",
+          "token": "CBLLEW7HD2RWATVSMLAGWM4G3WCHSHDJ25ALP4DI6LULV5TU35N2CIZA",
+          "decimals": 7,
+          "cFactor": 0,
+          "lFactor": 7500000,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 1,
+          "symbol": "USDC",
+          "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "decimals": 7,
+          "cFactor": 9500000,
+          "lFactor": 9500000,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 2,
+          "symbol": "POOL",
+          "token": "CDXFLNBIBD75DKS2HLNMMWMBMTTYWAJLH7OUUH3S5NWZ3FD7LERNOE4W",
+          "decimals": 7,
+          "cFactor": 6000000,
+          "lFactor": 0,
+          "bShares": "0",
+          "dShares": "0"
+        }
+      ]
+    },
+    {
+      "version": "v1",
+      "name": "ClickPesa DebtFund Managed",
+      "id": "CBVOPI6QC6OWVCOEZDCFELAGQNAOHUS4CWOKAVADKQZXVSWR2R5IAKO7",
+      "status": 4,
+      "instanceLiveUntil": 0,
+      "deploymentLedger": 53896524,
+      "deploymentTx": "3031dbe1fa1951c678ad7b78c2b1b65f45d011f3528474930df01159c135d4d6",
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "CPCT",
+          "token": "CA2Q5JMZZKOLVD3O446BP3IFU6EIZ5PKRHAJ22S67LTRVOYVLHLN2B3V",
+          "decimals": 7,
+          "cFactor": 9800000,
+          "lFactor": 0,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 1,
+          "symbol": "USDC",
+          "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "decimals": 7,
+          "cFactor": 0,
+          "lFactor": 9800000,
+          "bShares": "0",
+          "dShares": "0"
+        }
+      ]
+    },
+    {
+      "version": "v2",
+      "name": "Solv",
+      "id": "CC4HHXPKR3FIXUQEC53MAK2IVWD6APAEBBXP5XCIW5FISN6PQOAC6UXG",
+      "status": 3,
+      "instanceLiveUntil": 66720002,
+      "deploymentLedger": 63688597,
+      "deploymentTx": "900b6e81f0dbef249852c89f5c0f2f120945aa31a3c0f2bfe54fd2e8b61c5d7f",
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "SolvBTC",
+          "token": "CBIJBDNZNF4X35BJ4FFZWCDBSCKOP5NB4PLG4SNENRMLAPYG4P5FM6VN",
+          "decimals": 8,
+          "cFactor": 7800000,
+          "lFactor": 0,
+          "enabled": true,
+          "bShares": "196668",
+          "dShares": "0"
+        },
+        {
+          "index": 1,
+          "symbol": "xSolvBTC",
+          "token": "CAUP7NFABXE5TJRL3FKTPMWRLC7IAXYDCTHQRFSCLR5TMGKHOOQO772J",
+          "decimals": 8,
+          "cFactor": 7800000,
+          "lFactor": 0,
+          "enabled": true,
+          "bShares": "10000",
+          "dShares": "0"
+        },
+        {
+          "index": 2,
+          "symbol": "USDC",
+          "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "decimals": 7,
+          "cFactor": 9000000,
+          "lFactor": 9500000,
+          "enabled": true,
+          "bShares": "119965467",
+          "dShares": "118052493"
+        },
+        {
+          "index": 3,
+          "symbol": "PYUSD",
+          "token": "CCCRWH6Q3FNP3I2I57BDLM5AFAT7O6OF6GKQOC6SSJNDAVRZ57SPHGU2",
+          "decimals": 7,
+          "cFactor": 9000000,
+          "lFactor": 9500000,
+          "enabled": true,
+          "bShares": "0",
+          "dShares": "0"
+        }
+      ]
+    },
+    {
+      "version": "v1",
+      "name": "Lightning",
+      "id": "CCTZXMW3DJIKDI3UVDUJR6PM4WFFEB5RIWDXJBGIEFBD5XFHI26LZ5BU",
+      "status": 2,
+      "instanceLiveUntil": 0,
+      "deploymentLedger": 53796332,
+      "deploymentTx": "03ddfee69795ffb6c6a269d02b263b79504523acf01acac6fb3d8cd3de2d1dbf",
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "XLM",
+          "token": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+          "decimals": 7,
+          "cFactor": 7500000,
+          "lFactor": 7500000,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 1,
+          "symbol": "USDC",
+          "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "decimals": 7,
+          "cFactor": 9500000,
+          "lFactor": 9500000,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 2,
+          "symbol": "BTCLN",
+          "token": "CBHIQPUXLFLC5O44ZJVUTCL5LMZFLVGU5DEIGSYKBSAPFMOGTKOQEPFM",
+          "decimals": 7,
+          "cFactor": 7000000,
+          "lFactor": 5000000,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 3,
+          "symbol": "XRP",
+          "token": "CAAV3AE3VKD2P4TY7LWTQMMJHIJ4WOCZ5ANCIJPC3NRSERKVXNHBU2W7",
+          "decimals": 7,
+          "cFactor": 2000000,
+          "lFactor": 5000000,
+          "bShares": "0",
+          "dShares": "0"
+        }
+      ]
+    },
+    {
+      "version": "v1",
+      "name": "XRP",
+      "id": "CDJD2PFCHD2R4SHP3WJ4C6JEF445ODSO74WOCKNFS25I4XI7HMLK3VYO",
+      "status": 2,
+      "instanceLiveUntil": 0,
+      "deploymentLedger": 55857910,
+      "deploymentTx": "aac859155dca4447073135d1a60a9a3ecdb98827beddaf783786572a0ddac780",
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "XRP",
+          "token": "CAAV3AE3VKD2P4TY7LWTQMMJHIJ4WOCZ5ANCIJPC3NRSERKVXNHBU2W7",
+          "decimals": 7,
+          "cFactor": 7500000,
+          "lFactor": 7500000,
+          "bShares": "2593830",
+          "dShares": "0"
+        },
+        {
+          "index": 1,
+          "symbol": "USDC",
+          "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "decimals": 7,
+          "cFactor": 9500000,
+          "lFactor": 9500000,
+          "bShares": "6660239",
+          "dShares": "0"
+        },
+        {
+          "index": 2,
+          "symbol": "XLM",
+          "token": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+          "decimals": 7,
+          "cFactor": 7500000,
+          "lFactor": 7500000,
+          "bShares": "50000000",
+          "dShares": "0"
+        }
+      ]
+    },
+    {
+      "version": "v1",
+      "name": "ClickPesa DebtFund SME",
+      "id": "CDK4KXOYG332TO7VDARUJ66RMQTEADFSZY3RDJZQBS7ZFCD25RV52NXP",
+      "status": 3,
+      "instanceLiveUntil": 0,
+      "deploymentLedger": 54121945,
+      "deploymentTx": "caabd1d0956303b43090d72abce2fe4c9e41eba09633192bf662e051f47ba546",
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "CPCT",
+          "token": "CA2Q5JMZZKOLVD3O446BP3IFU6EIZ5PKRHAJ22S67LTRVOYVLHLN2B3V",
+          "decimals": 7,
+          "cFactor": 9800000,
+          "lFactor": 0,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 1,
+          "symbol": "USDC",
+          "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "decimals": 7,
+          "cFactor": 0,
+          "lFactor": 9800000,
+          "bShares": "8000000",
+          "dShares": "0"
+        }
+      ]
+    },
+    {
+      "version": "v2",
+      "name": "Spectra PTs",
+      "id": "CDZVHCO7LDUJZSME3PJPJXAKT7F6W5IXSOXTJ2QEK3Y2X2CDUREBUMUY",
+      "status": 2,
+      "instanceLiveUntil": 0,
+      "deploymentLedger": 62967177,
+      "deploymentTx": "788925705774564a020a4468a9582b83213ce8814d3c12ffe2d30b099c9c5501",
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "wPT-steakUSDC(USDC)-2026/11/02",
+          "token": "CCXU7Z4FUOG4PV7GMXI5IF4YIN52I3XKDIJCKFYWBELBPJTUG7OSU2Y7",
+          "decimals": 7,
+          "cFactor": 9000000,
+          "lFactor": 0,
+          "enabled": true,
+          "bShares": "100000000",
+          "dShares": "0"
+        }
+      ]
+    },
+    {
+      "version": "v1",
+      "name": "ClickPesa DebtFund SME",
+      "id": "CADP6E57HEJOAWHBSTEDJYFJSRU5C5D7YBHFEET23CAHD2KGD4XKCFMS",
+      "status": 6,
+      "instanceLiveUntil": 0,
+      "deploymentLedger": 54087773,
+      "deploymentTx": "f6beb66e8837ed23aaf36258ed93be0f589ce8602916bb2622d72be8fd48b122",
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "CPCT",
+          "token": "CA2Q5JMZZKOLVD3O446BP3IFU6EIZ5PKRHAJ22S67LTRVOYVLHLN2B3V",
+          "decimals": 7,
+          "cFactor": 9800000,
+          "lFactor": 0,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 1,
+          "symbol": "USDC",
+          "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "decimals": 7,
+          "cFactor": 0,
+          "lFactor": 9800000,
+          "bShares": "0",
+          "dShares": "0"
+        }
+      ]
+    },
+    {
+      "version": "v2",
+      "name": "Etherfuse",
+      "id": "CADR6Q2UOCDJAGXMAB2E6SRT35STLZ2IGLZUCXJQG7TC2LNKCU5RTQVY",
+      "status": 6,
+      "instanceLiveUntil": 0,
+      "deploymentLedger": 60001454,
+      "deploymentTx": "8d0cf574ab144b90e8dca67f0c5c4cc3db954d1b312c1cdec4c8fc74638e39ef",
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "XLM",
+          "token": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+          "decimals": 7,
+          "cFactor": 7500000,
+          "lFactor": 7500000,
+          "enabled": true,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 1,
+          "symbol": "USDC",
+          "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "decimals": 7,
+          "cFactor": 9500000,
+          "lFactor": 9500000,
+          "enabled": true,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 2,
+          "symbol": "CETES",
+          "token": "CAL6ER2TI6CTRAY6BFXWNWA7WTYXUXTQCHUBCIBU5O6KM3HJFG6Z6VXV",
+          "decimals": 7,
+          "cFactor": 8000000,
+          "lFactor": 8000000,
+          "enabled": true,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 3,
+          "symbol": "USTRY",
+          "token": "CBLV4ATSIWU67CFSQU2NVRKINQIKUZ2ODSZBUJTJ43VJVRSBTZYOPNUR",
+          "decimals": 7,
+          "cFactor": 9000000,
+          "lFactor": 9000000,
+          "enabled": true,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 4,
+          "symbol": "TESOURO",
+          "token": "CD6M4R2322BYCY2LNWM74PEBQAQ63SA3DUJLI3L4225U4ZVCLMSCBCIS",
+          "decimals": 7,
+          "cFactor": 8000000,
+          "lFactor": 8000000,
+          "enabled": true,
+          "bShares": "0",
+          "dShares": "0"
+        }
+      ]
+    },
+    {
+      "version": "v2",
+      "name": "New Fixed",
+      "id": "CAIYBZSBI6XXI3W7EDXDRWLUBK3RCAPHTK4DNX74DZGWE53KYWBHE236",
+      "status": 6,
+      "instanceLiveUntil": 0,
+      "deploymentLedger": 64139127,
+      "deploymentTx": "949e47d822c6113dbc62f977c8318c4da259ea1cb4fb84015ac29508b9e6b2f8",
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "XLM",
+          "token": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+          "decimals": 7,
+          "cFactor": 7500000,
+          "lFactor": 7500000,
+          "enabled": true,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 1,
+          "symbol": "USDC",
+          "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "decimals": 7,
+          "cFactor": 9500000,
+          "lFactor": 9500000,
+          "enabled": true,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 2,
+          "symbol": "EURC",
+          "token": "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV",
+          "decimals": 7,
+          "cFactor": 9500000,
+          "lFactor": 9500000,
+          "enabled": true,
+          "bShares": "0",
+          "dShares": "0"
+        }
+      ]
+    },
+    {
+      "version": "v2",
+      "name": "Etherfuse",
+      "id": "CALRF5I2OCJCU577R6MZBCY5IIXNMAAG6PNMN7GUKEYIXBJCJN2FJRVI",
+      "status": 6,
+      "instanceLiveUntil": 0,
+      "deploymentLedger": 59954487,
+      "deploymentTx": "f073f28a8a4010811bacdfad72a1ae654bacc27d9602f8085230af47c8888977",
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "XLM",
+          "token": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+          "decimals": 7,
+          "cFactor": 7500000,
+          "lFactor": 7500000,
+          "enabled": true,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 1,
+          "symbol": "USDC",
+          "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "decimals": 7,
+          "cFactor": 9500000,
+          "lFactor": 9500000,
+          "enabled": true,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 2,
+          "symbol": "CETES",
+          "token": "CAL6ER2TI6CTRAY6BFXWNWA7WTYXUXTQCHUBCIBU5O6KM3HJFG6Z6VXV",
+          "decimals": 7,
+          "cFactor": 8000000,
+          "lFactor": 8000000,
+          "enabled": true,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 3,
+          "symbol": "USTRY",
+          "token": "CBLV4ATSIWU67CFSQU2NVRKINQIKUZ2ODSZBUJTJ43VJVRSBTZYOPNUR",
+          "decimals": 7,
+          "cFactor": 9000000,
+          "lFactor": 9000000,
+          "enabled": true,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 4,
+          "symbol": "TESOURO",
+          "token": "CD6M4R2322BYCY2LNWM74PEBQAQ63SA3DUJLI3L4225U4ZVCLMSCBCIS",
+          "decimals": 7,
+          "cFactor": 8000000,
+          "lFactor": 8000000,
+          "enabled": true,
+          "bShares": "0",
+          "dShares": "0"
+        }
+      ]
+    },
+    {
+      "version": "v1",
+      "name": "ClickPesa DebtFund SME",
+      "id": "CB22FIF722FWWHKDX6URY2LHTOS6TWLPXL2IOGY5QS6YNQXTRBDCNPD3",
+      "status": 6,
+      "instanceLiveUntil": 0,
+      "deploymentLedger": 54090188,
+      "deploymentTx": "db9c3cf9dad4eb8bb368cd8be5241f2025a7c305992250d5e93767d689b0d65a",
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "CPCT",
+          "token": "CA2Q5JMZZKOLVD3O446BP3IFU6EIZ5PKRHAJ22S67LTRVOYVLHLN2B3V",
+          "decimals": 7,
+          "cFactor": 9800000,
+          "lFactor": 0,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 1,
+          "symbol": "USDC",
+          "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "decimals": 7,
+          "cFactor": 0,
+          "lFactor": 9800000,
+          "bShares": "0",
+          "dShares": "0"
+        }
+      ]
+    },
+    {
+      "version": "v2",
+      "name": "Orbit",
+      "id": "CB4OFHAY2TAEYUVPOJS36S657C6NYMSIFUNCCA5AHYT46Y5XUID3O2ED",
+      "status": 6,
+      "instanceLiveUntil": 0,
+      "deploymentLedger": 56871010,
+      "deploymentTx": "f07e9595a46ac30e3c4ba083446dae3d32b0d017c0244b849ddfe74316297b6c",
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "XLM",
+          "token": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+          "decimals": 7,
+          "cFactor": 7500000,
+          "lFactor": 0,
+          "enabled": true,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 1,
+          "symbol": "USTRY",
+          "token": "CBLV4ATSIWU67CFSQU2NVRKINQIKUZ2ODSZBUJTJ43VJVRSBTZYOPNUR",
+          "decimals": 7,
+          "cFactor": 9000000,
+          "lFactor": 0,
+          "enabled": true,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 2,
+          "symbol": "CETES",
+          "token": "CAL6ER2TI6CTRAY6BFXWNWA7WTYXUXTQCHUBCIBU5O6KM3HJFG6Z6VXV",
+          "decimals": 7,
+          "cFactor": 8500000,
+          "lFactor": 0,
+          "enabled": true,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 3,
+          "symbol": "CBKGPWG",
+          "token": "CBKGPWGKSKZF52CFHMTRR23TBWTPMRDIYZ4O2P5VS65BMHYH4DXMCJZC",
+          "decimals": 7,
+          "cFactor": 0,
+          "lFactor": 10000000,
+          "enabled": true,
+          "bShares": "0",
+          "dShares": "0"
+        }
+      ]
+    },
+    {
+      "version": "v1",
+      "name": "ClickPesa DebtFund SME",
+      "id": "CB7V7T52OLKMBC5QPL7GH2OKR4XV6YWDURUXSAAAFCPSNX7EPBYF5DJE",
+      "status": 6,
+      "instanceLiveUntil": 0,
+      "deploymentLedger": 54118571,
+      "deploymentTx": "25a18549f34761f1a9416d46254e3528eec8f849717d367d599b45563fb716ae",
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "CPCT",
+          "token": "CA2Q5JMZZKOLVD3O446BP3IFU6EIZ5PKRHAJ22S67LTRVOYVLHLN2B3V",
+          "decimals": 7,
+          "cFactor": 9800000,
+          "lFactor": 0,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 1,
+          "symbol": "USDC",
+          "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "decimals": 7,
+          "cFactor": 0,
+          "lFactor": 9800000,
+          "bShares": "0",
+          "dShares": "0"
+        }
+      ]
+    },
+    {
+      "version": "v2",
+      "name": "YieldBlox",
+      "id": "CBNR7PYFY775UG7W37B4OJG2OBBUKLFW6VIBHFDKKLR2HECPRMRZMDK3",
+      "status": 6,
+      "instanceLiveUntil": 0,
+      "deploymentLedger": 56630960,
+      "deploymentTx": "dad787673d76e030860b35a44d134517992054bd5ca35e3d890ccaec056be975",
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "XLM",
+          "token": "CAS3J7GYLGXMF6TDJBBYYSE3HQ6BBSMLNUQ34T6TZMYMW2EVH34XOWMA",
+          "decimals": 7,
+          "cFactor": 7500000,
+          "lFactor": 7500000,
+          "enabled": true,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 1,
+          "symbol": "USDC",
+          "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "decimals": 7,
+          "cFactor": 9500000,
+          "lFactor": 9500000,
+          "enabled": true,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 2,
+          "symbol": "EURC",
+          "token": "CDTKPWPLOURQA2SGTKTUQOWRCBZEORB4BWBOMJ3D3ZTQQSGE5F6JBQLV",
+          "decimals": 7,
+          "cFactor": 9000000,
+          "lFactor": 9000000,
+          "enabled": true,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 3,
+          "symbol": "AQUA",
+          "token": "CAUIKL3IYGMERDRUN6YSCLWVAKIFG5Q4YJHUKM4S4NJZQIA3BAS6OJPK",
+          "decimals": 7,
+          "cFactor": 0,
+          "lFactor": 5000000,
+          "enabled": true,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 4,
+          "symbol": "USDGLO",
+          "token": "CB226ZOEYXTBPD3QEGABTJYSKZVBP2PASEISLG3SBMTN5CE4QZUVZ3CE",
+          "decimals": 7,
+          "cFactor": 9000000,
+          "lFactor": 9000000,
+          "enabled": true,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 5,
+          "symbol": "USTRY",
+          "token": "CBLV4ATSIWU67CFSQU2NVRKINQIKUZ2ODSZBUJTJ43VJVRSBTZYOPNUR",
+          "decimals": 7,
+          "cFactor": 9000000,
+          "lFactor": 9000000,
+          "enabled": true,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 6,
+          "symbol": "CETES",
+          "token": "CAL6ER2TI6CTRAY6BFXWNWA7WTYXUXTQCHUBCIBU5O6KM3HJFG6Z6VXV",
+          "decimals": 7,
+          "cFactor": 8000000,
+          "lFactor": 8000000,
+          "enabled": true,
+          "bShares": "0",
+          "dShares": "0"
+        }
+      ]
+    },
+    {
+      "version": "v1",
+      "name": "ClickPesa DebtFund SME",
+      "id": "CDAKUFO3WOUG2DLY6XTNRKBSK53VJTJXMTOUEMPKOWN4R756OFICXWID",
+      "status": 6,
+      "instanceLiveUntil": 0,
+      "deploymentLedger": 54090332,
+      "deploymentTx": "49fa2658672ebb6030223ea3668a9a1620753fa78ee45ed0d4c10893eb136e7c",
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "CPCT",
+          "token": "CA2Q5JMZZKOLVD3O446BP3IFU6EIZ5PKRHAJ22S67LTRVOYVLHLN2B3V",
+          "decimals": 7,
+          "cFactor": 9800000,
+          "lFactor": 0,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 1,
+          "symbol": "USDC",
+          "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "decimals": 7,
+          "cFactor": 0,
+          "lFactor": 9800000,
+          "bShares": "0",
+          "dShares": "0"
+        }
+      ]
+    },
+    {
+      "version": "v1",
+      "name": "ClickPesa DebtFund SME",
+      "id": "CDIUMS2ZNGNGHDRBKFXS4QU23ATPYCTDBUHGZ6FS2MPAEY37FAC4JD3R",
+      "status": 6,
+      "instanceLiveUntil": 0,
+      "deploymentLedger": 54101364,
+      "deploymentTx": "b1342578b01a8f861320e0e9a0543cf126ba61388426afa4193e15911a485f76",
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "CPCT",
+          "token": "CA2Q5JMZZKOLVD3O446BP3IFU6EIZ5PKRHAJ22S67LTRVOYVLHLN2B3V",
+          "decimals": 7,
+          "cFactor": 9800000,
+          "lFactor": 0,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 1,
+          "symbol": "USDC",
+          "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "decimals": 7,
+          "cFactor": 0,
+          "lFactor": 9800000,
+          "bShares": "0",
+          "dShares": "0"
+        }
+      ]
+    },
+    {
+      "version": "v1",
+      "name": "ClickPesa DebtFund SME",
+      "id": "CDJ6Q3A2NUK3ANWFGXCHUBPQJXKAXBHNUVILGTEOTSEH2NDZC4FI632B",
+      "status": 6,
+      "instanceLiveUntil": 0,
+      "deploymentLedger": 54090251,
+      "deploymentTx": "5dce6c54bbead38c26f4d1e245792e046fffeb179ca54b7d38e2dbe543f24b16",
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "CPCT",
+          "token": "CA2Q5JMZZKOLVD3O446BP3IFU6EIZ5PKRHAJ22S67LTRVOYVLHLN2B3V",
+          "decimals": 7,
+          "cFactor": 9800000,
+          "lFactor": 0,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 1,
+          "symbol": "USDC",
+          "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "decimals": 7,
+          "cFactor": 0,
+          "lFactor": 9800000,
+          "bShares": "0",
+          "dShares": "0"
+        }
+      ]
+    },
+    {
+      "version": "v1",
+      "name": "ClickPesa DebtFund SME",
+      "id": "CDL3EQ4P3DQH5Q6BT3AINZCCJKUHSXPJAOF7YP3JE7MFJX7FGXHPT27B",
+      "status": 6,
+      "instanceLiveUntil": 0,
+      "deploymentLedger": 54090236,
+      "deploymentTx": "7ef9ec2d91f09ad1e9a378ff43854fdd3451f74fffc928f33c016c8333ba44b7",
+      "reserves": []
+    },
+    {
+      "version": "v1",
+      "name": "XUSD Pool",
+      "id": "CDU4RTOYFZERUD727WW6VRXH5IK35GLCXCPK5ILUYRLLYYMTYSCJXUEA",
+      "status": 6,
+      "instanceLiveUntil": 0,
+      "deploymentLedger": 53137756,
+      "deploymentTx": "11a8156ceb467c54e0d1ea7cf44cdbab55bf23d294b233647654bc406a5fa816",
+      "reserves": [
+        {
+          "index": 0,
+          "symbol": "XUSD",
+          "token": "CDSS6WEULPMFGSAJT23W37PFL2VQK6FUNXBQE62D7WWOKGQ3IUO7ISJ6",
+          "decimals": 7,
+          "cFactor": 9800000,
+          "lFactor": 9800000,
+          "bShares": "0",
+          "dShares": "0"
+        },
+        {
+          "index": 1,
+          "symbol": "USDC",
+          "token": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
+          "decimals": 7,
+          "cFactor": 9800000,
+          "lFactor": 9800000,
+          "bShares": "0",
+          "dShares": "0"
+        }
+      ]
+    }
+  ]
+}
